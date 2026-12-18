@@ -1,0 +1,72 @@
+{
+  "selection": "best Stage 04 pooled-OOF macro-F1 for each K (next candidate used if the sampler cannot fit the holdout)",
+  "k_values": [
+    3,
+    5
+  ],
+  "split": "publication-grouped 80/20 holdout; sampler fitted on training papers only",
+  "background_rows_requested": 40,
+  "explanation_rows_requested": 100,
+  "kernel_shap_nsamples": 100,
+  "interpretation": "Associational feature contributions; not causal effects.",
+  "runs": {
+    "3": {
+      "model": "GradientBoosting",
+      "sampler": "ROS",
+      "stage04_macro_f1_mean": 0.65803834684149,
+      "train_records": 86,
+      "test_records": 25,
+      "train_publications": 67,
+      "test_publications": 17,
+      "train_class_counts_before_sampling": {
+        "0": 75,
+        "1": 4,
+        "2": 7
+      },
+      "class_counts_after_sampling": {
+        "0": 75,
+        "1": 75,
+        "2": 75
+      },
+      "background_rows": 40,
+      "explained_rows": 25,
+      "beeswarm_class": 0,
+      "shap_value_shape": [
+        25,
+        61,
+        3
+      ]
+    },
+    "5": {
+      "model": "GradientBoosting",
+      "sampler": "none",
+      "stage04_macro_f1_mean": 0.3253546896254986,
+      "train_records": 86,
+      "test_records": 25,
+      "train_publications": 67,
+      "test_publications": 17,
+      "train_class_counts_before_sampling": {
+        "0": 67,
+        "1": 3,
+        "2": 10,
+        "3": 5,
+        "4": 1
+      },
+      "class_counts_after_sampling": {
+        "0": 67,
+        "1": 3,
+        "2": 10,
+        "3": 5,
+        "4": 1
+      },
+      "background_rows": 40,
+      "explained_rows": 25,
+      "beeswarm_class": 0,
+      "shap_value_shape": [
+        25,
+        61,
+        5
+      ]
+    }
+  }
+}

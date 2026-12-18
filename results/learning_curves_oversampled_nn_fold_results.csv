@@ -1,0 +1,1081 @@
+K,model,sampler,repeat,training_fraction,training_records,validation_records,training_publications,validation_publications,training_macro_f1,validation_macro_f1,training_accuracy,validation_accuracy,resampled_records,minimum_training_class_count,singleton_fallback,status,reason
+3,NeuralNetwork,ROS,1,0.2,18,22,16,17,1.0,0.25925925925925924,1.0,0.6363636363636364,48.0,1.0,False,completed,
+3,NeuralNetwork,ADASYN,1,0.2,18,22,16,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+3,NeuralNetwork,SMOTE,1,0.2,18,22,16,17,1.0,0.25925925925925924,1.0,0.6363636363636364,48.0,1.0,True,completed,
+3,NeuralNetwork,ROS,1,0.3,27,22,25,17,1.0,0.31746031746031744,1.0,0.9090909090909091,72.0,1.0,False,completed,
+3,NeuralNetwork,ADASYN,1,0.3,27,22,25,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+3,NeuralNetwork,SMOTE,1,0.3,27,22,25,17,1.0,0.3,1.0,0.8181818181818182,72.0,1.0,True,completed,
+3,NeuralNetwork,ROS,1,0.4,36,22,34,17,1.0,0.2702702702702703,1.0,0.6818181818181818,96.0,1.0,False,completed,
+3,NeuralNetwork,ADASYN,1,0.4,36,22,34,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+3,NeuralNetwork,SMOTE,1,0.4,36,22,34,17,1.0,0.2807017543859649,1.0,0.7272727272727273,96.0,1.0,True,completed,
+3,NeuralNetwork,ROS,1,0.5,44,22,42,17,1.0,0.2807017543859649,1.0,0.7272727272727273,117.0,1.0,False,completed,
+3,NeuralNetwork,ADASYN,1,0.5,44,22,42,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+3,NeuralNetwork,SMOTE,1,0.5,44,22,42,17,1.0,0.2905982905982906,1.0,0.7727272727272727,117.0,1.0,True,completed,
+3,NeuralNetwork,ROS,1,0.6,53,22,51,17,1.0,0.2807017543859649,1.0,0.7272727272727273,144.0,1.0,False,completed,
+3,NeuralNetwork,ADASYN,1,0.6,53,22,51,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+3,NeuralNetwork,SMOTE,1,0.6,53,22,51,17,1.0,0.2807017543859649,1.0,0.7272727272727273,144.0,1.0,True,completed,
+3,NeuralNetwork,ROS,1,0.7,62,22,56,17,1.0,0.3,1.0,0.8181818181818182,165.0,3.0,False,completed,
+3,NeuralNetwork,ADASYN,1,0.7,62,22,56,17,1.0,0.2702702702702703,1.0,0.6818181818181818,166.0,3.0,False,completed,
+3,NeuralNetwork,SMOTE,1,0.7,62,22,56,17,1.0,0.2702702702702703,1.0,0.6818181818181818,165.0,3.0,False,completed,
+3,NeuralNetwork,ROS,1,0.8,72,22,61,17,0.9253333333333332,0.43157894736842106,0.9583333333333334,0.8181818181818182,192.0,2.0,False,completed,
+3,NeuralNetwork,ADASYN,1,0.8,72,22,61,17,0.9470899470899471,0.43157894736842106,0.9722222222222222,0.8181818181818182,190.0,2.0,False,completed,
+3,NeuralNetwork,SMOTE,1,0.8,72,22,61,17,0.9470899470899471,0.43157894736842106,0.9722222222222222,0.8181818181818182,192.0,2.0,False,completed,
+3,NeuralNetwork,ROS,1,0.9,81,22,65,17,0.9580610021786492,0.65,0.9753086419753086,0.9090909090909091,207.0,4.0,False,completed,
+3,NeuralNetwork,ADASYN,1,0.9,81,22,65,17,0.9535024154589372,0.31746031746031744,0.9753086419753086,0.9090909090909091,207.0,4.0,False,completed,
+3,NeuralNetwork,SMOTE,1,0.9,81,22,65,17,0.9535024154589372,0.31746031746031744,0.9753086419753086,0.9090909090909091,207.0,4.0,False,completed,
+3,NeuralNetwork,ROS,1,1.0,89,22,67,17,0.9585769980506823,0.6585365853658537,0.9775280898876404,0.9545454545454546,231.0,4.0,False,completed,
+3,NeuralNetwork,ADASYN,1,1.0,89,22,67,17,0.9585769980506823,0.6585365853658537,0.9775280898876404,0.9545454545454546,231.0,4.0,False,completed,
+3,NeuralNetwork,SMOTE,1,1.0,89,22,67,17,0.9585769980506823,0.6585365853658537,0.9775280898876404,0.9545454545454546,231.0,4.0,False,completed,
+3,NeuralNetwork,ROS,2,0.2,18,22,16,17,1.0,0.3,1.0,0.8181818181818182,48.0,1.0,False,completed,
+3,NeuralNetwork,ADASYN,2,0.2,18,22,16,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+3,NeuralNetwork,SMOTE,2,0.2,18,22,16,17,1.0,0.3,1.0,0.8181818181818182,48.0,1.0,True,completed,
+3,NeuralNetwork,ROS,2,0.3,27,22,25,17,1.0,0.36190476190476195,1.0,0.6818181818181818,72.0,1.0,False,completed,
+3,NeuralNetwork,ADASYN,2,0.3,27,22,25,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+3,NeuralNetwork,SMOTE,2,0.3,27,22,25,17,1.0,0.43157894736842106,1.0,0.8181818181818182,72.0,1.0,True,completed,
+3,NeuralNetwork,ROS,2,0.4,36,22,34,17,1.0,0.3,1.0,0.8181818181818182,99.0,1.0,False,completed,
+3,NeuralNetwork,ADASYN,2,0.4,36,22,34,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+3,NeuralNetwork,SMOTE,2,0.4,36,22,34,17,1.0,0.2807017543859649,1.0,0.7272727272727273,99.0,1.0,True,completed,
+3,NeuralNetwork,ROS,2,0.5,44,22,42,17,1.0,0.2702702702702703,1.0,0.6818181818181818,117.0,1.0,False,completed,
+3,NeuralNetwork,ADASYN,2,0.5,44,22,42,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+3,NeuralNetwork,SMOTE,2,0.5,44,22,42,17,1.0,0.2702702702702703,1.0,0.6818181818181818,117.0,1.0,True,completed,
+3,NeuralNetwork,ROS,2,0.6,53,22,51,17,1.0,0.3089430894308943,1.0,0.8636363636363636,144.0,1.0,False,completed,
+3,NeuralNetwork,ADASYN,2,0.6,53,22,51,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+3,NeuralNetwork,SMOTE,2,0.6,53,22,51,17,1.0,0.3,1.0,0.8181818181818182,144.0,1.0,True,completed,
+3,NeuralNetwork,ROS,2,0.7,62,22,56,17,1.0,0.2702702702702703,1.0,0.6818181818181818,165.0,3.0,False,completed,
+3,NeuralNetwork,ADASYN,2,0.7,62,22,56,17,1.0,0.2807017543859649,1.0,0.7272727272727273,164.0,3.0,False,completed,
+3,NeuralNetwork,SMOTE,2,0.7,62,22,56,17,1.0,0.2807017543859649,1.0,0.7272727272727273,165.0,3.0,False,completed,
+3,NeuralNetwork,ROS,2,0.8,72,22,61,17,0.9604184337008764,0.6410256410256411,0.9861111111111112,0.8636363636363636,198.0,2.0,False,completed,
+3,NeuralNetwork,ADASYN,2,0.8,72,22,61,17,0.9604184337008764,0.3,0.9861111111111112,0.8181818181818182,199.0,2.0,False,completed,
+3,NeuralNetwork,SMOTE,2,0.8,72,22,61,17,0.9604184337008764,0.2905982905982906,0.9861111111111112,0.7727272727272727,198.0,2.0,False,completed,
+3,NeuralNetwork,ROS,2,0.9,81,22,65,17,0.9185185185185185,0.6585365853658537,0.9629629629629629,0.9545454545454546,207.0,4.0,False,completed,
+3,NeuralNetwork,ADASYN,2,0.9,81,22,65,17,0.9338772005152425,0.6585365853658537,0.9629629629629629,0.9545454545454546,207.0,4.0,False,completed,
+3,NeuralNetwork,SMOTE,2,0.9,81,22,65,17,0.9580610021786492,0.6585365853658537,0.9753086419753086,0.9545454545454546,207.0,4.0,False,completed,
+3,NeuralNetwork,ROS,2,1.0,89,22,67,17,0.9193034093696345,0.6585365853658537,0.9662921348314607,0.9545454545454546,231.0,4.0,False,completed,
+3,NeuralNetwork,ADASYN,2,1.0,89,22,67,17,0.9193034093696345,0.6585365853658537,0.9662921348314607,0.9545454545454546,233.0,4.0,False,completed,
+3,NeuralNetwork,SMOTE,2,1.0,89,22,67,17,0.9585769980506823,0.6585365853658537,0.9775280898876404,0.9545454545454546,231.0,4.0,False,completed,
+3,NeuralNetwork,ROS,3,0.2,18,22,16,17,1.0,0.25925925925925924,1.0,0.6363636363636364,39.0,1.0,False,completed,
+3,NeuralNetwork,ADASYN,3,0.2,18,22,16,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+3,NeuralNetwork,SMOTE,3,0.2,18,22,16,17,1.0,0.24761904761904763,1.0,0.5909090909090909,39.0,1.0,True,completed,
+3,NeuralNetwork,ROS,3,0.3,27,22,25,17,1.0,0.3993993993993994,1.0,0.7727272727272727,75.0,1.0,False,completed,
+3,NeuralNetwork,ADASYN,3,0.3,27,22,25,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+3,NeuralNetwork,SMOTE,3,0.3,27,22,25,17,1.0,0.3993993993993994,1.0,0.7727272727272727,75.0,1.0,True,completed,
+3,NeuralNetwork,ROS,3,0.4,36,22,34,17,1.0,0.3,1.0,0.8181818181818182,96.0,1.0,False,completed,
+3,NeuralNetwork,ADASYN,3,0.4,36,22,34,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+3,NeuralNetwork,SMOTE,3,0.4,36,22,34,17,1.0,0.2807017543859649,1.0,0.7272727272727273,96.0,1.0,True,completed,
+3,NeuralNetwork,ROS,3,0.5,44,22,42,17,1.0,0.373015873015873,1.0,0.7272727272727273,120.0,1.0,False,completed,
+3,NeuralNetwork,ADASYN,3,0.5,44,22,42,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+3,NeuralNetwork,SMOTE,3,0.5,44,22,42,17,1.0,0.373015873015873,1.0,0.7272727272727273,120.0,1.0,True,completed,
+3,NeuralNetwork,ROS,3,0.6,53,22,51,17,1.0,0.2702702702702703,1.0,0.6818181818181818,144.0,1.0,False,completed,
+3,NeuralNetwork,ADASYN,3,0.6,53,22,51,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+3,NeuralNetwork,SMOTE,3,0.6,53,22,51,17,1.0,0.2702702702702703,1.0,0.6818181818181818,144.0,1.0,True,completed,
+3,NeuralNetwork,ROS,3,0.7,62,22,56,17,1.0,0.3089430894308943,1.0,0.8636363636363636,168.0,2.0,False,completed,
+3,NeuralNetwork,ADASYN,3,0.7,62,22,56,17,1.0,0.3089430894308943,1.0,0.8636363636363636,167.0,2.0,False,completed,
+3,NeuralNetwork,SMOTE,3,0.7,62,22,56,17,1.0,0.3089430894308943,1.0,0.8636363636363636,168.0,2.0,False,completed,
+3,NeuralNetwork,ROS,3,0.8,72,22,61,17,0.9470899470899471,0.6315789473684211,0.9722222222222222,0.8181818181818182,192.0,2.0,False,completed,
+3,NeuralNetwork,ADASYN,3,0.8,72,22,61,17,0.9470899470899471,0.5299145299145299,0.9722222222222222,0.8636363636363636,190.0,2.0,False,completed,
+3,NeuralNetwork,SMOTE,3,0.8,72,22,61,17,0.9470899470899471,0.46491228070175444,0.9722222222222222,0.8181818181818182,192.0,2.0,False,completed,
+3,NeuralNetwork,ROS,3,0.9,81,22,65,17,0.9399610136452242,0.6585365853658537,0.9629629629629629,0.9545454545454546,207.0,4.0,False,completed,
+3,NeuralNetwork,ADASYN,3,0.9,81,22,65,17,0.9535024154589372,0.6585365853658537,0.9753086419753086,0.9545454545454546,210.0,4.0,False,completed,
+3,NeuralNetwork,SMOTE,3,0.9,81,22,65,17,0.9338772005152425,0.6585365853658537,0.9629629629629629,0.9545454545454546,207.0,4.0,False,completed,
+3,NeuralNetwork,ROS,3,1.0,89,22,67,17,0.9585769980506823,0.6585365853658537,0.9775280898876404,0.9545454545454546,231.0,4.0,False,completed,
+3,NeuralNetwork,ADASYN,3,1.0,89,22,67,17,0.954004329004329,0.6585365853658537,0.9775280898876404,0.9545454545454546,231.0,4.0,False,completed,
+3,NeuralNetwork,SMOTE,3,1.0,89,22,67,17,0.9585769980506823,0.6585365853658537,0.9775280898876404,0.9545454545454546,231.0,4.0,False,completed,
+3,NeuralNetwork,ROS,4,0.2,18,22,16,17,1.0,0.2702702702702703,1.0,0.6818181818181818,42.0,1.0,False,completed,
+3,NeuralNetwork,ADASYN,4,0.2,18,22,16,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+3,NeuralNetwork,SMOTE,4,0.2,18,22,16,17,1.0,0.2702702702702703,1.0,0.6818181818181818,42.0,1.0,True,completed,
+3,NeuralNetwork,ROS,4,0.3,27,22,25,17,1.0,0.2807017543859649,1.0,0.7272727272727273,69.0,1.0,False,completed,
+3,NeuralNetwork,ADASYN,4,0.3,27,22,25,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+3,NeuralNetwork,SMOTE,4,0.3,27,22,25,17,1.0,0.2807017543859649,1.0,0.7272727272727273,69.0,1.0,True,completed,
+3,NeuralNetwork,ROS,4,0.4,36,22,34,17,1.0,0.2702702702702703,1.0,0.6818181818181818,93.0,1.0,False,completed,
+3,NeuralNetwork,ADASYN,4,0.4,36,22,34,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+3,NeuralNetwork,SMOTE,4,0.4,36,22,34,17,1.0,0.2702702702702703,1.0,0.6818181818181818,93.0,1.0,True,completed,
+3,NeuralNetwork,ROS,4,0.5,44,22,42,17,1.0,0.2807017543859649,1.0,0.7272727272727273,120.0,1.0,False,completed,
+3,NeuralNetwork,ADASYN,4,0.5,44,22,42,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+3,NeuralNetwork,SMOTE,4,0.5,44,22,42,17,1.0,0.2807017543859649,1.0,0.7272727272727273,120.0,1.0,True,completed,
+3,NeuralNetwork,ROS,4,0.6,53,22,51,17,1.0,0.4743589743589744,1.0,0.8636363636363636,144.0,1.0,False,completed,
+3,NeuralNetwork,ADASYN,4,0.6,53,22,51,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+3,NeuralNetwork,SMOTE,4,0.6,53,22,51,17,1.0,0.3993993993993994,1.0,0.7727272727272727,144.0,1.0,True,completed,
+3,NeuralNetwork,ROS,4,0.7,62,22,56,17,0.9600131104555883,0.31746031746031744,0.9838709677419355,0.9090909090909091,171.0,1.0,False,completed,
+3,NeuralNetwork,ADASYN,4,0.7,62,22,56,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+3,NeuralNetwork,SMOTE,4,0.7,62,22,56,17,1.0,0.31746031746031744,1.0,0.9090909090909091,171.0,1.0,True,completed,
+3,NeuralNetwork,ROS,4,0.8,72,22,61,17,0.9254593175853018,0.43157894736842106,0.9583333333333334,0.8181818181818182,195.0,1.0,False,completed,
+3,NeuralNetwork,ADASYN,4,0.8,72,22,61,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+3,NeuralNetwork,SMOTE,4,0.8,72,22,61,17,0.9254593175853018,0.43157894736842106,0.9583333333333334,0.8181818181818182,195.0,1.0,True,completed,
+3,NeuralNetwork,ROS,4,0.9,81,22,65,17,0.9580610021786492,0.6585365853658537,0.9753086419753086,0.9545454545454546,207.0,4.0,False,completed,
+3,NeuralNetwork,ADASYN,4,0.9,81,22,65,17,0.9399610136452242,0.5388888888888889,0.9629629629629629,0.9090909090909091,207.0,4.0,False,completed,
+3,NeuralNetwork,SMOTE,4,0.9,81,22,65,17,0.9338772005152425,0.6585365853658537,0.9629629629629629,0.9545454545454546,207.0,4.0,False,completed,
+3,NeuralNetwork,ROS,4,1.0,89,22,67,17,0.9585769980506823,0.6585365853658537,0.9775280898876404,0.9545454545454546,231.0,4.0,False,completed,
+3,NeuralNetwork,ADASYN,4,1.0,89,22,67,17,0.9585769980506823,0.6585365853658537,0.9775280898876404,0.9545454545454546,232.0,4.0,False,completed,
+3,NeuralNetwork,SMOTE,4,1.0,89,22,67,17,0.954004329004329,0.6585365853658537,0.9775280898876404,0.9545454545454546,231.0,4.0,False,completed,
+3,NeuralNetwork,ROS,5,0.2,18,22,16,17,1.0,0.3,1.0,0.8181818181818182,48.0,1.0,False,completed,
+3,NeuralNetwork,ADASYN,5,0.2,18,22,16,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+3,NeuralNetwork,SMOTE,5,0.2,18,22,16,17,1.0,0.3,1.0,0.8181818181818182,48.0,1.0,True,completed,
+3,NeuralNetwork,ROS,5,0.3,27,22,25,17,1.0,0.2807017543859649,1.0,0.7272727272727273,66.0,1.0,False,completed,
+3,NeuralNetwork,ADASYN,5,0.3,27,22,25,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+3,NeuralNetwork,SMOTE,5,0.3,27,22,25,17,1.0,0.2807017543859649,1.0,0.7272727272727273,66.0,1.0,True,completed,
+3,NeuralNetwork,ROS,5,0.4,36,22,34,17,1.0,0.2807017543859649,1.0,0.7272727272727273,99.0,1.0,False,completed,
+3,NeuralNetwork,ADASYN,5,0.4,36,22,34,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+3,NeuralNetwork,SMOTE,5,0.4,36,22,34,17,1.0,0.3,1.0,0.8181818181818182,99.0,1.0,True,completed,
+3,NeuralNetwork,ROS,5,0.5,44,22,42,17,1.0,0.2905982905982906,1.0,0.7727272727272727,117.0,1.0,False,completed,
+3,NeuralNetwork,ADASYN,5,0.5,44,22,42,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+3,NeuralNetwork,SMOTE,5,0.5,44,22,42,17,1.0,0.2905982905982906,1.0,0.7727272727272727,117.0,1.0,True,completed,
+3,NeuralNetwork,ROS,5,0.6,53,22,51,17,1.0,0.2702702702702703,1.0,0.6818181818181818,144.0,1.0,False,completed,
+3,NeuralNetwork,ADASYN,5,0.6,53,22,51,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+3,NeuralNetwork,SMOTE,5,0.6,53,22,51,17,1.0,0.2702702702702703,1.0,0.6818181818181818,144.0,1.0,True,completed,
+3,NeuralNetwork,ROS,5,0.7,62,22,56,17,0.9665223665223666,0.3,0.9838709677419355,0.8181818181818182,159.0,4.0,False,completed,
+3,NeuralNetwork,ADASYN,5,0.7,62,22,56,17,0.9665223665223666,0.3,0.9838709677419355,0.8181818181818182,158.0,4.0,False,completed,
+3,NeuralNetwork,SMOTE,5,0.7,62,22,56,17,0.9665223665223666,0.3,0.9838709677419355,0.8181818181818182,159.0,4.0,False,completed,
+3,NeuralNetwork,ROS,5,0.8,72,22,61,17,0.9253333333333332,0.6585365853658537,0.9583333333333334,0.9545454545454546,192.0,2.0,False,completed,
+3,NeuralNetwork,ADASYN,5,0.8,72,22,61,17,0.9470899470899471,0.5388888888888889,0.9722222222222222,0.9090909090909091,190.0,2.0,False,completed,
+3,NeuralNetwork,SMOTE,5,0.8,72,22,61,17,0.9470899470899471,0.5388888888888889,0.9722222222222222,0.9090909090909091,192.0,2.0,False,completed,
+3,NeuralNetwork,ROS,5,0.9,81,22,65,17,0.9399610136452242,0.6585365853658537,0.9629629629629629,0.9545454545454546,207.0,4.0,False,completed,
+3,NeuralNetwork,ADASYN,5,0.9,81,22,65,17,0.9399610136452242,0.6585365853658537,0.9629629629629629,0.9545454545454546,210.0,4.0,False,completed,
+3,NeuralNetwork,SMOTE,5,0.9,81,22,65,17,0.9399610136452242,0.5388888888888889,0.9629629629629629,0.9090909090909091,207.0,4.0,False,completed,
+3,NeuralNetwork,ROS,5,1.0,89,22,67,17,0.9407459044963402,0.6585365853658537,0.9662921348314607,0.9545454545454546,231.0,4.0,False,completed,
+3,NeuralNetwork,ADASYN,5,1.0,89,22,67,17,0.9585769980506823,0.31746031746031744,0.9775280898876404,0.9090909090909091,233.0,4.0,False,completed,
+3,NeuralNetwork,SMOTE,5,1.0,89,22,67,17,0.9585769980506823,0.6585365853658537,0.9775280898876404,0.9545454545454546,231.0,4.0,False,completed,
+3,NeuralNetwork,ROS,6,0.2,18,22,16,17,1.0,0.2549019607843137,1.0,0.5909090909090909,45.0,1.0,False,completed,
+3,NeuralNetwork,ADASYN,6,0.2,18,22,16,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+3,NeuralNetwork,SMOTE,6,0.2,18,22,16,17,1.0,0.2702702702702703,1.0,0.6818181818181818,45.0,1.0,True,completed,
+3,NeuralNetwork,ROS,6,0.3,27,22,25,17,1.0,0.2905982905982906,1.0,0.7727272727272727,69.0,1.0,False,completed,
+3,NeuralNetwork,ADASYN,6,0.3,27,22,25,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+3,NeuralNetwork,SMOTE,6,0.3,27,22,25,17,1.0,0.2905982905982906,1.0,0.7727272727272727,69.0,1.0,True,completed,
+3,NeuralNetwork,ROS,6,0.4,36,22,34,17,1.0,0.31746031746031744,1.0,0.9090909090909091,102.0,1.0,False,completed,
+3,NeuralNetwork,ADASYN,6,0.4,36,22,34,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+3,NeuralNetwork,SMOTE,6,0.4,36,22,34,17,1.0,0.31746031746031744,1.0,0.9090909090909091,102.0,1.0,True,completed,
+3,NeuralNetwork,ROS,6,0.5,44,22,42,17,1.0,0.3089430894308943,1.0,0.8636363636363636,120.0,1.0,False,completed,
+3,NeuralNetwork,ADASYN,6,0.5,44,22,42,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+3,NeuralNetwork,SMOTE,6,0.5,44,22,42,17,1.0,0.3089430894308943,1.0,0.8636363636363636,120.0,1.0,True,completed,
+3,NeuralNetwork,ROS,6,0.6,53,22,51,17,0.9594541910331383,0.3,0.9811320754716981,0.8181818181818182,144.0,1.0,False,completed,
+3,NeuralNetwork,ADASYN,6,0.6,53,22,51,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+3,NeuralNetwork,SMOTE,6,0.6,53,22,51,17,0.9594541910331383,0.3,0.9811320754716981,0.8181818181818182,144.0,1.0,True,completed,
+3,NeuralNetwork,ROS,6,0.7,62,22,56,17,0.9665817048994619,0.3,0.9838709677419355,0.8181818181818182,162.0,3.0,False,completed,
+3,NeuralNetwork,ADASYN,6,0.7,62,22,56,17,0.9665817048994619,0.2905982905982906,0.9838709677419355,0.7727272727272727,162.0,3.0,False,completed,
+3,NeuralNetwork,SMOTE,6,0.7,62,22,56,17,0.9665817048994619,0.3,0.9838709677419355,0.8181818181818182,162.0,3.0,False,completed,
+3,NeuralNetwork,ROS,6,0.8,72,22,61,17,0.9671129903688044,0.5388888888888889,0.9861111111111112,0.9090909090909091,195.0,2.0,False,completed,
+3,NeuralNetwork,ADASYN,6,0.8,72,22,61,17,0.9671129903688044,0.5388888888888889,0.9861111111111112,0.9090909090909091,196.0,2.0,False,completed,
+3,NeuralNetwork,SMOTE,6,0.8,72,22,61,17,0.9671129903688044,0.5388888888888889,0.9861111111111112,0.9090909090909091,195.0,2.0,False,completed,
+3,NeuralNetwork,ROS,6,0.9,81,22,65,17,0.9580610021786492,0.5105105105105104,0.9753086419753086,0.7727272727272727,207.0,4.0,False,completed,
+3,NeuralNetwork,ADASYN,6,0.9,81,22,65,17,0.9580610021786492,0.52046783625731,0.9753086419753086,0.8181818181818182,209.0,4.0,False,completed,
+3,NeuralNetwork,SMOTE,6,0.9,81,22,65,17,0.9580610021786492,0.5105105105105104,0.9753086419753086,0.7727272727272727,207.0,4.0,False,completed,
+3,NeuralNetwork,ROS,6,1.0,89,22,67,17,0.9585769980506823,0.6585365853658537,0.9775280898876404,0.9545454545454546,231.0,4.0,False,completed,
+3,NeuralNetwork,ADASYN,6,1.0,89,22,67,17,0.9585769980506823,0.6585365853658537,0.9775280898876404,0.9545454545454546,231.0,4.0,False,completed,
+3,NeuralNetwork,SMOTE,6,1.0,89,22,67,17,0.9585769980506823,0.6585365853658537,0.9775280898876404,0.9545454545454546,231.0,4.0,False,completed,
+3,NeuralNetwork,ROS,7,0.2,18,22,16,17,1.0,0.2549019607843137,1.0,0.5909090909090909,45.0,1.0,False,completed,
+3,NeuralNetwork,ADASYN,7,0.2,18,22,16,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+3,NeuralNetwork,SMOTE,7,0.2,18,22,16,17,1.0,0.25925925925925924,1.0,0.6363636363636364,45.0,1.0,True,completed,
+3,NeuralNetwork,ROS,7,0.3,27,22,25,17,1.0,0.3,1.0,0.8181818181818182,66.0,1.0,False,completed,
+3,NeuralNetwork,ADASYN,7,0.3,27,22,25,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+3,NeuralNetwork,SMOTE,7,0.3,27,22,25,17,1.0,0.2905982905982906,1.0,0.7727272727272727,66.0,1.0,True,completed,
+3,NeuralNetwork,ROS,7,0.4,36,22,34,17,1.0,0.2905982905982906,1.0,0.7727272727272727,96.0,1.0,False,completed,
+3,NeuralNetwork,ADASYN,7,0.4,36,22,34,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+3,NeuralNetwork,SMOTE,7,0.4,36,22,34,17,1.0,0.2905982905982906,1.0,0.7727272727272727,96.0,1.0,True,completed,
+3,NeuralNetwork,ROS,7,0.5,44,22,42,17,1.0,0.31746031746031744,1.0,0.9090909090909091,120.0,1.0,False,completed,
+3,NeuralNetwork,ADASYN,7,0.5,44,22,42,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+3,NeuralNetwork,SMOTE,7,0.5,44,22,42,17,1.0,0.31746031746031744,1.0,0.9090909090909091,120.0,1.0,True,completed,
+3,NeuralNetwork,ROS,7,0.6,53,22,51,17,1.0,0.2702702702702703,1.0,0.6818181818181818,144.0,1.0,False,completed,
+3,NeuralNetwork,ADASYN,7,0.6,53,22,51,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+3,NeuralNetwork,SMOTE,7,0.6,53,22,51,17,1.0,0.2702702702702703,1.0,0.6818181818181818,144.0,1.0,True,completed,
+3,NeuralNetwork,ROS,7,0.7,62,22,56,17,0.9665817048994619,0.5105105105105104,0.9838709677419355,0.7727272727272727,162.0,3.0,False,completed,
+3,NeuralNetwork,ADASYN,7,0.7,62,22,56,17,0.9665817048994619,0.45495495495495497,0.9838709677419355,0.7727272727272727,163.0,3.0,False,completed,
+3,NeuralNetwork,SMOTE,7,0.7,62,22,56,17,0.9665817048994619,0.46491228070175444,0.9838709677419355,0.8181818181818182,162.0,3.0,False,completed,
+3,NeuralNetwork,ROS,7,0.8,72,22,61,17,0.9469164715066354,0.46491228070175444,0.9722222222222222,0.8181818181818182,186.0,4.0,False,completed,
+3,NeuralNetwork,ADASYN,7,0.8,72,22,61,17,0.9469164715066354,0.52046783625731,0.9722222222222222,0.8181818181818182,186.0,4.0,False,completed,
+3,NeuralNetwork,SMOTE,7,0.8,72,22,61,17,0.9469164715066354,0.52046783625731,0.9722222222222222,0.8181818181818182,186.0,4.0,False,completed,
+3,NeuralNetwork,ROS,7,0.9,81,22,65,17,0.9399610136452242,0.6585365853658537,0.9629629629629629,0.9545454545454546,207.0,4.0,False,completed,
+3,NeuralNetwork,ADASYN,7,0.9,81,22,65,17,0.9535024154589372,0.6585365853658537,0.9753086419753086,0.9545454545454546,207.0,4.0,False,completed,
+3,NeuralNetwork,SMOTE,7,0.9,81,22,65,17,0.9399610136452242,0.6585365853658537,0.9629629629629629,0.9545454545454546,207.0,4.0,False,completed,
+3,NeuralNetwork,ROS,7,1.0,89,22,67,17,0.9407459044963402,0.6585365853658537,0.9662921348314607,0.9545454545454546,231.0,4.0,False,completed,
+3,NeuralNetwork,ADASYN,7,1.0,89,22,67,17,0.9585769980506823,0.6585365853658537,0.9775280898876404,0.9545454545454546,232.0,4.0,False,completed,
+3,NeuralNetwork,SMOTE,7,1.0,89,22,67,17,0.9407459044963402,0.6585365853658537,0.9662921348314607,0.9545454545454546,231.0,4.0,False,completed,
+3,NeuralNetwork,ROS,8,0.2,18,22,16,17,1.0,0.2807017543859649,1.0,0.7272727272727273,42.0,1.0,False,completed,
+3,NeuralNetwork,ADASYN,8,0.2,18,22,16,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+3,NeuralNetwork,SMOTE,8,0.2,18,22,16,17,1.0,0.2905982905982906,1.0,0.7727272727272727,42.0,1.0,True,completed,
+3,NeuralNetwork,ROS,8,0.3,27,22,25,17,1.0,0.3,1.0,0.8181818181818182,72.0,1.0,False,completed,
+3,NeuralNetwork,ADASYN,8,0.3,27,22,25,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+3,NeuralNetwork,SMOTE,8,0.3,27,22,25,17,1.0,0.3,1.0,0.8181818181818182,72.0,1.0,True,completed,
+3,NeuralNetwork,ROS,8,0.4,36,22,34,17,1.0,0.2905982905982906,1.0,0.7727272727272727,99.0,1.0,False,completed,
+3,NeuralNetwork,ADASYN,8,0.4,36,22,34,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+3,NeuralNetwork,SMOTE,8,0.4,36,22,34,17,1.0,0.3,1.0,0.8181818181818182,99.0,1.0,True,completed,
+3,NeuralNetwork,ROS,8,0.5,44,22,42,17,1.0,0.3,1.0,0.8181818181818182,120.0,1.0,False,completed,
+3,NeuralNetwork,ADASYN,8,0.5,44,22,42,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+3,NeuralNetwork,SMOTE,8,0.5,44,22,42,17,1.0,0.3089430894308943,1.0,0.8636363636363636,120.0,1.0,True,completed,
+3,NeuralNetwork,ROS,8,0.6,53,22,51,17,1.0,0.2905982905982906,1.0,0.7727272727272727,144.0,1.0,False,completed,
+3,NeuralNetwork,ADASYN,8,0.6,53,22,51,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+3,NeuralNetwork,SMOTE,8,0.6,53,22,51,17,1.0,0.3,1.0,0.8181818181818182,144.0,1.0,True,completed,
+3,NeuralNetwork,ROS,8,0.7,62,22,56,17,0.9600131104555883,0.3089430894308943,0.9838709677419355,0.8636363636363636,171.0,1.0,False,completed,
+3,NeuralNetwork,ADASYN,8,0.7,62,22,56,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+3,NeuralNetwork,SMOTE,8,0.7,62,22,56,17,1.0,0.3,1.0,0.8181818181818182,171.0,1.0,True,completed,
+3,NeuralNetwork,ROS,8,0.8,72,22,61,17,0.9670722977809593,0.3089430894308943,0.9861111111111112,0.8636363636363636,192.0,3.0,False,completed,
+3,NeuralNetwork,ADASYN,8,0.8,72,22,61,17,0.9670722977809593,0.3089430894308943,0.9861111111111112,0.8636363636363636,190.0,3.0,False,completed,
+3,NeuralNetwork,SMOTE,8,0.8,72,22,61,17,0.9670722977809593,0.3089430894308943,0.9861111111111112,0.8636363636363636,192.0,3.0,False,completed,
+3,NeuralNetwork,ROS,8,0.9,81,22,65,17,0.9139970262233036,0.6585365853658537,0.9629629629629629,0.9545454545454546,207.0,4.0,False,completed,
+3,NeuralNetwork,ADASYN,8,0.9,81,22,65,17,0.9580610021786492,0.6585365853658537,0.9753086419753086,0.9545454545454546,210.0,4.0,False,completed,
+3,NeuralNetwork,SMOTE,8,0.9,81,22,65,17,0.9535024154589372,0.6585365853658537,0.9753086419753086,0.9545454545454546,207.0,4.0,False,completed,
+3,NeuralNetwork,ROS,8,1.0,89,22,67,17,0.9585769980506823,0.6585365853658537,0.9775280898876404,0.9545454545454546,231.0,4.0,False,completed,
+3,NeuralNetwork,ADASYN,8,1.0,89,22,67,17,0.9407459044963402,0.6585365853658537,0.9662921348314607,0.9545454545454546,232.0,4.0,False,completed,
+3,NeuralNetwork,SMOTE,8,1.0,89,22,67,17,0.9585769980506823,0.6585365853658537,0.9775280898876404,0.9545454545454546,231.0,4.0,False,completed,
+3,NeuralNetwork,ROS,9,0.2,18,22,16,17,1.0,0.2807017543859649,1.0,0.7272727272727273,42.0,1.0,False,completed,
+3,NeuralNetwork,ADASYN,9,0.2,18,22,16,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+3,NeuralNetwork,SMOTE,9,0.2,18,22,16,17,1.0,0.2807017543859649,1.0,0.7272727272727273,42.0,1.0,True,completed,
+3,NeuralNetwork,ROS,9,0.3,27,22,25,17,1.0,0.2905982905982906,1.0,0.7727272727272727,72.0,1.0,False,completed,
+3,NeuralNetwork,ADASYN,9,0.3,27,22,25,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+3,NeuralNetwork,SMOTE,9,0.3,27,22,25,17,1.0,0.3,1.0,0.8181818181818182,72.0,1.0,True,completed,
+3,NeuralNetwork,ROS,9,0.4,36,22,34,17,1.0,0.2905982905982906,1.0,0.7727272727272727,102.0,1.0,False,completed,
+3,NeuralNetwork,ADASYN,9,0.4,36,22,34,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+3,NeuralNetwork,SMOTE,9,0.4,36,22,34,17,1.0,0.2905982905982906,1.0,0.7727272727272727,102.0,1.0,True,completed,
+3,NeuralNetwork,ROS,9,0.5,44,22,42,17,1.0,0.3089430894308943,1.0,0.8636363636363636,120.0,1.0,False,completed,
+3,NeuralNetwork,ADASYN,9,0.5,44,22,42,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+3,NeuralNetwork,SMOTE,9,0.5,44,22,42,17,1.0,0.2905982905982906,1.0,0.7727272727272727,120.0,1.0,True,completed,
+3,NeuralNetwork,ROS,9,0.6,53,22,51,17,1.0,0.25925925925925924,1.0,0.6363636363636364,144.0,1.0,False,completed,
+3,NeuralNetwork,ADASYN,9,0.6,53,22,51,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+3,NeuralNetwork,SMOTE,9,0.6,53,22,51,17,1.0,0.25925925925925924,1.0,0.6363636363636364,144.0,1.0,True,completed,
+3,NeuralNetwork,ROS,9,0.7,62,22,56,17,1.0,0.4743589743589744,1.0,0.8636363636363636,171.0,1.0,False,completed,
+3,NeuralNetwork,ADASYN,9,0.7,62,22,56,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+3,NeuralNetwork,SMOTE,9,0.7,62,22,56,17,1.0,0.3089430894308943,1.0,0.8636363636363636,171.0,1.0,True,completed,
+3,NeuralNetwork,ROS,9,0.8,72,22,61,17,0.9470046082949309,0.5299145299145299,0.9722222222222222,0.8636363636363636,189.0,3.0,False,completed,
+3,NeuralNetwork,ADASYN,9,0.8,72,22,61,17,0.9470046082949309,0.43157894736842106,0.9722222222222222,0.8181818181818182,188.0,3.0,False,completed,
+3,NeuralNetwork,SMOTE,9,0.8,72,22,61,17,0.9470046082949309,0.43157894736842106,0.9722222222222222,0.8181818181818182,189.0,3.0,False,completed,
+3,NeuralNetwork,ROS,9,0.9,81,22,65,17,0.9399610136452242,0.5388888888888889,0.9629629629629629,0.9090909090909091,207.0,4.0,False,completed,
+3,NeuralNetwork,ADASYN,9,0.9,81,22,65,17,0.9338772005152425,0.4743589743589744,0.9629629629629629,0.8636363636363636,209.0,4.0,False,completed,
+3,NeuralNetwork,SMOTE,9,0.9,81,22,65,17,0.9399610136452242,0.4743589743589744,0.9629629629629629,0.8636363636363636,207.0,4.0,False,completed,
+3,NeuralNetwork,ROS,9,1.0,89,22,67,17,0.9585769980506823,0.5388888888888889,0.9775280898876404,0.9090909090909091,231.0,4.0,False,completed,
+3,NeuralNetwork,ADASYN,9,1.0,89,22,67,17,0.9585769980506823,0.5388888888888889,0.9775280898876404,0.9090909090909091,233.0,4.0,False,completed,
+3,NeuralNetwork,SMOTE,9,1.0,89,22,67,17,0.954004329004329,0.5388888888888889,0.9775280898876404,0.9090909090909091,231.0,4.0,False,completed,
+3,NeuralNetwork,ROS,10,0.2,18,22,16,17,1.0,0.3,1.0,0.8181818181818182,45.0,1.0,False,completed,
+3,NeuralNetwork,ADASYN,10,0.2,18,22,16,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+3,NeuralNetwork,SMOTE,10,0.2,18,22,16,17,1.0,0.2807017543859649,1.0,0.7272727272727273,45.0,1.0,True,completed,
+3,NeuralNetwork,ROS,10,0.3,27,22,25,17,1.0,0.2702702702702703,1.0,0.6818181818181818,69.0,1.0,False,completed,
+3,NeuralNetwork,ADASYN,10,0.3,27,22,25,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+3,NeuralNetwork,SMOTE,10,0.3,27,22,25,17,1.0,0.2702702702702703,1.0,0.6818181818181818,69.0,1.0,True,completed,
+3,NeuralNetwork,ROS,10,0.4,36,22,34,17,1.0,0.4743589743589744,1.0,0.8636363636363636,96.0,1.0,False,completed,
+3,NeuralNetwork,ADASYN,10,0.4,36,22,34,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+3,NeuralNetwork,SMOTE,10,0.4,36,22,34,17,1.0,0.3,1.0,0.8181818181818182,96.0,1.0,True,completed,
+3,NeuralNetwork,ROS,10,0.5,44,22,42,17,1.0,0.2702702702702703,1.0,0.6818181818181818,120.0,1.0,False,completed,
+3,NeuralNetwork,ADASYN,10,0.5,44,22,42,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+3,NeuralNetwork,SMOTE,10,0.5,44,22,42,17,1.0,0.2702702702702703,1.0,0.6818181818181818,120.0,1.0,True,completed,
+3,NeuralNetwork,ROS,10,0.6,53,22,51,17,0.948944526264114,0.3,0.9811320754716981,0.8181818181818182,147.0,1.0,False,completed,
+3,NeuralNetwork,ADASYN,10,0.6,53,22,51,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+3,NeuralNetwork,SMOTE,10,0.6,53,22,51,17,1.0,0.3,1.0,0.8181818181818182,147.0,1.0,True,completed,
+3,NeuralNetwork,ROS,10,0.7,62,22,56,17,1.0,0.2807017543859649,1.0,0.7272727272727273,162.0,4.0,False,completed,
+3,NeuralNetwork,ADASYN,10,0.7,62,22,56,17,1.0,0.2905982905982906,1.0,0.7727272727272727,161.0,4.0,False,completed,
+3,NeuralNetwork,SMOTE,10,0.7,62,22,56,17,1.0,0.2905982905982906,1.0,0.7727272727272727,162.0,4.0,False,completed,
+3,NeuralNetwork,ROS,10,0.8,72,22,61,17,0.9469164715066354,0.5388888888888889,0.9722222222222222,0.9090909090909091,186.0,4.0,False,completed,
+3,NeuralNetwork,ADASYN,10,0.8,72,22,61,17,0.9469164715066354,0.5388888888888889,0.9722222222222222,0.9090909090909091,186.0,4.0,False,completed,
+3,NeuralNetwork,SMOTE,10,0.8,72,22,61,17,0.9469164715066354,0.5388888888888889,0.9722222222222222,0.9090909090909091,186.0,4.0,False,completed,
+3,NeuralNetwork,ROS,10,0.9,81,22,65,17,0.9580610021786492,0.6585365853658537,0.9753086419753086,0.9545454545454546,207.0,4.0,False,completed,
+3,NeuralNetwork,ADASYN,10,0.9,81,22,65,17,0.9535024154589372,0.5299145299145299,0.9753086419753086,0.8636363636363636,207.0,4.0,False,completed,
+3,NeuralNetwork,SMOTE,10,0.9,81,22,65,17,0.9535024154589372,0.5299145299145299,0.9753086419753086,0.8636363636363636,207.0,4.0,False,completed,
+3,NeuralNetwork,ROS,10,1.0,89,22,67,17,0.9585769980506823,0.6585365853658537,0.9775280898876404,0.9545454545454546,231.0,4.0,False,completed,
+3,NeuralNetwork,ADASYN,10,1.0,89,22,67,17,0.9585769980506823,0.6585365853658537,0.9775280898876404,0.9545454545454546,233.0,4.0,False,completed,
+3,NeuralNetwork,SMOTE,10,1.0,89,22,67,17,0.9585769980506823,0.6585365853658537,0.9775280898876404,0.9545454545454546,231.0,4.0,False,completed,
+4,NeuralNetwork,ROS,1,0.2,18,22,15,17,1.0,0.3232323232323232,1.0,0.7272727272727273,52.0,1.0,False,completed,
+4,NeuralNetwork,ADASYN,1,0.2,18,22,15,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+4,NeuralNetwork,SMOTE,1,0.2,18,22,15,17,1.0,0.3232323232323232,1.0,0.7272727272727273,52.0,1.0,True,completed,
+4,NeuralNetwork,ROS,1,0.3,27,22,24,17,0.9111111111111111,0.296969696969697,0.9629629629629629,0.6363636363636364,92.0,1.0,False,completed,
+4,NeuralNetwork,ADASYN,1,0.3,27,22,24,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+4,NeuralNetwork,SMOTE,1,0.3,27,22,24,17,0.9111111111111111,0.2803030303030303,0.9629629629629629,0.6363636363636364,92.0,1.0,True,completed,
+4,NeuralNetwork,ROS,1,0.4,36,22,33,17,1.0,0.2936507936507936,1.0,0.7727272727272727,116.0,1.0,False,completed,
+4,NeuralNetwork,ADASYN,1,0.4,36,22,33,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+4,NeuralNetwork,SMOTE,1,0.4,36,22,33,17,1.0,0.20833333333333334,1.0,0.6818181818181818,116.0,1.0,True,completed,
+4,NeuralNetwork,ROS,1,0.5,44,22,41,17,0.960952380952381,0.5619047619047619,0.9772727272727273,0.8636363636363636,152.0,1.0,False,completed,
+4,NeuralNetwork,ADASYN,1,0.5,44,22,41,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+4,NeuralNetwork,SMOTE,1,0.5,44,22,41,17,1.0,0.6527777777777778,1.0,0.9090909090909091,152.0,1.0,True,completed,
+4,NeuralNetwork,ROS,1,0.6,53,22,50,17,1.0,0.3035714285714286,1.0,0.5,180.0,1.0,False,completed,
+4,NeuralNetwork,ADASYN,1,0.6,53,22,50,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+4,NeuralNetwork,SMOTE,1,0.6,53,22,50,17,1.0,0.2944444444444444,1.0,0.5909090909090909,180.0,1.0,True,completed,
+4,NeuralNetwork,ROS,1,0.7,62,22,56,17,0.9143730886850153,0.31212121212121213,0.9838709677419355,0.7272727272727273,220.0,1.0,False,completed,
+4,NeuralNetwork,ADASYN,1,0.7,62,22,56,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+4,NeuralNetwork,SMOTE,1,0.7,62,22,56,17,0.9143730886850153,0.31212121212121213,0.9838709677419355,0.7272727272727273,220.0,1.0,True,completed,
+4,NeuralNetwork,ROS,1,0.8,72,22,61,17,0.926733193277311,0.33169934640522875,0.9583333333333334,0.7727272727272727,244.0,1.0,False,completed,
+4,NeuralNetwork,ADASYN,1,0.8,72,22,61,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+4,NeuralNetwork,SMOTE,1,0.8,72,22,61,17,0.926733193277311,0.33169934640522875,0.9583333333333334,0.7727272727272727,244.0,1.0,True,completed,
+4,NeuralNetwork,ROS,1,0.9,81,22,65,17,0.9275612617309698,0.37142857142857144,0.9629629629629629,0.8181818181818182,280.0,1.0,False,completed,
+4,NeuralNetwork,ADASYN,1,0.9,81,22,65,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+4,NeuralNetwork,SMOTE,1,0.9,81,22,65,17,0.9275612617309698,0.37896825396825395,0.9629629629629629,0.8636363636363636,280.0,1.0,True,completed,
+4,NeuralNetwork,ROS,1,1.0,89,22,67,17,0.9281337535014006,0.34558823529411764,0.9662921348314607,0.7727272727272727,312.0,1.0,False,completed,
+4,NeuralNetwork,ADASYN,1,1.0,89,22,67,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+4,NeuralNetwork,SMOTE,1,1.0,89,22,67,17,0.9281337535014006,0.37896825396825395,0.9662921348314607,0.8636363636363636,312.0,1.0,True,completed,
+4,NeuralNetwork,ROS,2,0.2,18,22,15,17,0.9066666666666666,0.34558823529411764,0.9444444444444444,0.7727272727272727,52.0,1.0,False,completed,
+4,NeuralNetwork,ADASYN,2,0.2,18,22,15,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+4,NeuralNetwork,SMOTE,2,0.2,18,22,15,17,0.9066666666666666,0.33169934640522875,0.9444444444444444,0.7727272727272727,52.0,1.0,True,completed,
+4,NeuralNetwork,ROS,2,0.3,27,22,24,17,1.0,0.3232323232323232,1.0,0.7272727272727273,84.0,1.0,False,completed,
+4,NeuralNetwork,ADASYN,2,0.3,27,22,24,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+4,NeuralNetwork,SMOTE,2,0.3,27,22,24,17,1.0,0.3232323232323232,1.0,0.7272727272727273,84.0,1.0,True,completed,
+4,NeuralNetwork,ROS,2,0.4,36,22,33,17,0.912568306010929,0.40990990990990994,0.9722222222222222,0.9090909090909091,124.0,1.0,False,completed,
+4,NeuralNetwork,ADASYN,2,0.4,36,22,33,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+4,NeuralNetwork,SMOTE,2,0.4,36,22,33,17,0.912568306010929,0.3634453781512605,0.9722222222222222,0.7727272727272727,124.0,1.0,True,completed,
+4,NeuralNetwork,ROS,2,0.5,44,22,41,17,1.0,0.2935483870967742,1.0,0.6363636363636364,144.0,1.0,False,completed,
+4,NeuralNetwork,ADASYN,2,0.5,44,22,41,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+4,NeuralNetwork,SMOTE,2,0.5,44,22,41,17,1.0,0.2935483870967742,1.0,0.6363636363636364,144.0,1.0,True,completed,
+4,NeuralNetwork,ROS,2,0.6,53,22,50,17,0.9139194139194139,0.3119047619047619,0.9811320754716981,0.7727272727272727,184.0,1.0,False,completed,
+4,NeuralNetwork,ADASYN,2,0.6,53,22,50,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+4,NeuralNetwork,SMOTE,2,0.6,53,22,50,17,0.9139194139194139,0.3634453781512605,0.9811320754716981,0.7727272727272727,184.0,1.0,True,completed,
+4,NeuralNetwork,ROS,2,0.7,62,22,56,17,1.0,0.31212121212121213,1.0,0.7272727272727273,216.0,1.0,False,completed,
+4,NeuralNetwork,ADASYN,2,0.7,62,22,56,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+4,NeuralNetwork,SMOTE,2,0.7,62,22,56,17,1.0,0.31212121212121213,1.0,0.7272727272727273,216.0,1.0,True,completed,
+4,NeuralNetwork,ROS,2,0.8,72,22,61,17,0.9646516393442623,0.37896825396825395,0.9722222222222222,0.8636363636363636,248.0,1.0,False,completed,
+4,NeuralNetwork,ADASYN,2,0.8,72,22,61,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+4,NeuralNetwork,SMOTE,2,0.8,72,22,61,17,0.9646516393442623,0.37896825396825395,0.9722222222222222,0.8636363636363636,248.0,1.0,True,completed,
+4,NeuralNetwork,ROS,2,0.9,81,22,65,17,0.9275612617309698,0.37142857142857144,0.9629629629629629,0.8181818181818182,280.0,1.0,False,completed,
+4,NeuralNetwork,ADASYN,2,0.9,81,22,65,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+4,NeuralNetwork,SMOTE,2,0.9,81,22,65,17,0.9275612617309698,0.37896825396825395,0.9629629629629629,0.8636363636363636,280.0,1.0,True,completed,
+4,NeuralNetwork,ROS,2,1.0,89,22,67,17,0.9281337535014006,0.32972972972972975,0.9662921348314607,0.8181818181818182,312.0,1.0,False,completed,
+4,NeuralNetwork,ADASYN,2,1.0,89,22,67,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+4,NeuralNetwork,SMOTE,2,1.0,89,22,67,17,0.9281337535014006,0.3055555555555555,0.9662921348314607,0.7727272727272727,312.0,1.0,True,completed,
+4,NeuralNetwork,ROS,3,0.2,18,22,15,17,1.0,0.2944444444444444,1.0,0.5909090909090909,52.0,1.0,False,completed,
+4,NeuralNetwork,ADASYN,3,0.2,18,22,15,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+4,NeuralNetwork,SMOTE,3,0.2,18,22,15,17,1.0,0.2835249042145594,1.0,0.5454545454545454,52.0,1.0,True,completed,
+4,NeuralNetwork,ROS,3,0.3,27,22,24,17,0.9105691056910569,0.3232323232323232,0.9629629629629629,0.7272727272727273,84.0,1.0,False,completed,
+4,NeuralNetwork,ADASYN,3,0.3,27,22,24,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+4,NeuralNetwork,SMOTE,3,0.3,27,22,24,17,0.9105691056910569,0.35357142857142854,0.9629629629629629,0.8181818181818182,84.0,1.0,True,completed,
+4,NeuralNetwork,ROS,3,0.4,36,22,33,17,0.9124293785310734,0.34558823529411764,0.9722222222222222,0.7727272727272727,120.0,1.0,False,completed,
+4,NeuralNetwork,ADASYN,3,0.4,36,22,33,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+4,NeuralNetwork,SMOTE,3,0.4,36,22,33,17,0.9124293785310734,0.34558823529411764,0.9722222222222222,0.7727272727272727,120.0,1.0,True,completed,
+4,NeuralNetwork,ROS,3,0.5,44,22,41,17,1.0,0.26666666666666666,1.0,0.5909090909090909,148.0,1.0,False,completed,
+4,NeuralNetwork,ADASYN,3,0.5,44,22,41,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+4,NeuralNetwork,SMOTE,3,0.5,44,22,41,17,1.0,0.26666666666666666,1.0,0.5909090909090909,148.0,1.0,True,completed,
+4,NeuralNetwork,ROS,3,0.6,53,22,50,17,0.9744637385086823,0.2935483870967742,0.9811320754716981,0.6363636363636364,180.0,1.0,False,completed,
+4,NeuralNetwork,ADASYN,3,0.6,53,22,50,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+4,NeuralNetwork,SMOTE,3,0.6,53,22,50,17,1.0,0.28445747800586507,1.0,0.6363636363636364,180.0,1.0,True,completed,
+4,NeuralNetwork,ROS,3,0.7,62,22,56,17,0.892718916303822,0.34558823529411764,0.967741935483871,0.7727272727272727,216.0,1.0,False,completed,
+4,NeuralNetwork,ADASYN,3,0.7,62,22,56,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+4,NeuralNetwork,SMOTE,3,0.7,62,22,56,17,0.8738095238095238,0.3232323232323232,0.9516129032258065,0.7272727272727273,216.0,1.0,True,completed,
+4,NeuralNetwork,ROS,3,0.8,72,22,61,17,0.9409565843992074,0.34558823529411764,0.9722222222222222,0.7727272727272727,248.0,1.0,False,completed,
+4,NeuralNetwork,ADASYN,3,0.8,72,22,61,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+4,NeuralNetwork,SMOTE,3,0.8,72,22,61,17,0.9409565843992074,0.3055555555555555,0.9722222222222222,0.7727272727272727,248.0,1.0,True,completed,
+4,NeuralNetwork,ROS,3,0.9,81,22,65,17,0.9275612617309698,0.261437908496732,0.9629629629629629,0.6818181818181818,280.0,1.0,False,completed,
+4,NeuralNetwork,ADASYN,3,0.9,81,22,65,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+4,NeuralNetwork,SMOTE,3,0.9,81,22,65,17,0.9231757451181912,0.261437908496732,0.9629629629629629,0.6818181818181818,280.0,1.0,True,completed,
+4,NeuralNetwork,ROS,3,1.0,89,22,67,17,0.9281337535014006,0.32972972972972975,0.9662921348314607,0.8181818181818182,312.0,1.0,False,completed,
+4,NeuralNetwork,ADASYN,3,1.0,89,22,67,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+4,NeuralNetwork,SMOTE,3,1.0,89,22,67,17,0.9281337535014006,0.32972972972972975,0.9662921348314607,0.8181818181818182,312.0,1.0,True,completed,
+4,NeuralNetwork,ROS,4,0.2,18,22,15,17,0.9074074074074073,0.20833333333333334,0.9444444444444444,0.6818181818181818,56.0,1.0,False,completed,
+4,NeuralNetwork,ADASYN,4,0.2,18,22,15,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+4,NeuralNetwork,SMOTE,4,0.2,18,22,15,17,0.9074074074074073,0.20833333333333334,0.9444444444444444,0.6818181818181818,56.0,1.0,True,completed,
+4,NeuralNetwork,ROS,4,0.3,27,22,24,17,0.9108527131782945,0.303125,0.9629629629629629,0.6818181818181818,88.0,1.0,False,completed,
+4,NeuralNetwork,ADASYN,4,0.3,27,22,24,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+4,NeuralNetwork,SMOTE,4,0.3,27,22,24,17,0.9108527131782945,0.3232323232323232,0.9629629629629629,0.7272727272727273,88.0,1.0,True,completed,
+4,NeuralNetwork,ROS,4,0.4,36,22,33,17,0.9122807017543859,0.2633228840125392,0.9722222222222222,0.5454545454545454,116.0,1.0,False,completed,
+4,NeuralNetwork,ADASYN,4,0.4,36,22,33,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+4,NeuralNetwork,SMOTE,4,0.4,36,22,33,17,0.9122807017543859,0.2833333333333333,0.9722222222222222,0.5909090909090909,116.0,1.0,True,completed,
+4,NeuralNetwork,ROS,4,0.5,44,22,41,17,0.9134199134199134,0.26497695852534564,0.9772727272727273,0.5909090909090909,156.0,1.0,False,completed,
+4,NeuralNetwork,ADASYN,4,0.5,44,22,41,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+4,NeuralNetwork,SMOTE,4,0.5,44,22,41,17,0.9134199134199134,0.303125,0.9772727272727273,0.6818181818181818,156.0,1.0,True,completed,
+4,NeuralNetwork,ROS,4,0.6,53,22,50,17,1.0,0.2833333333333333,1.0,0.5909090909090909,180.0,1.0,False,completed,
+4,NeuralNetwork,ADASYN,4,0.6,53,22,50,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+4,NeuralNetwork,SMOTE,4,0.6,53,22,50,17,1.0,0.2768817204301075,1.0,0.6363636363636364,180.0,1.0,True,completed,
+4,NeuralNetwork,ROS,4,0.7,62,22,56,17,0.9619047619047619,0.33712121212121215,0.9838709677419355,0.7272727272727273,212.0,1.0,False,completed,
+4,NeuralNetwork,ADASYN,4,0.7,62,22,56,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+4,NeuralNetwork,SMOTE,4,0.7,62,22,56,17,0.9619047619047619,0.3232323232323232,0.9838709677419355,0.7272727272727273,212.0,1.0,True,completed,
+4,NeuralNetwork,ROS,4,0.8,72,22,61,17,0.8643522982963676,0.37142857142857144,0.9444444444444444,0.8181818181818182,252.0,1.0,False,completed,
+4,NeuralNetwork,ADASYN,4,0.8,72,22,61,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+4,NeuralNetwork,SMOTE,4,0.8,72,22,61,17,0.8643522982963676,0.35357142857142854,0.9444444444444444,0.8181818181818182,252.0,1.0,True,completed,
+4,NeuralNetwork,ROS,4,0.9,81,22,65,17,0.9275612617309698,0.2773109243697479,0.9629629629629629,0.6818181818181818,280.0,1.0,False,completed,
+4,NeuralNetwork,ADASYN,4,0.9,81,22,65,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+4,NeuralNetwork,SMOTE,4,0.9,81,22,65,17,0.9275612617309698,0.2525252525252525,0.9629629629629629,0.6363636363636364,280.0,1.0,True,completed,
+4,NeuralNetwork,ROS,4,1.0,89,22,67,17,0.9281337535014006,0.34558823529411764,0.9662921348314607,0.7727272727272727,312.0,1.0,False,completed,
+4,NeuralNetwork,ADASYN,4,1.0,89,22,67,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+4,NeuralNetwork,SMOTE,4,1.0,89,22,67,17,0.9281337535014006,0.4027777777777778,0.9662921348314607,0.8636363636363636,312.0,1.0,True,completed,
+4,NeuralNetwork,ROS,5,0.2,18,22,15,17,0.9066666666666666,0.2935483870967742,0.9444444444444444,0.5909090909090909,52.0,1.0,False,completed,
+4,NeuralNetwork,ADASYN,5,0.2,18,22,15,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+4,NeuralNetwork,SMOTE,5,0.2,18,22,15,17,0.9066666666666666,0.303125,0.9444444444444444,0.6363636363636364,52.0,1.0,True,completed,
+4,NeuralNetwork,ROS,5,0.3,27,22,24,17,0.9111111111111111,0.30833333333333335,0.9629629629629629,0.5909090909090909,92.0,1.0,False,completed,
+4,NeuralNetwork,ADASYN,5,0.3,27,22,24,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+4,NeuralNetwork,SMOTE,5,0.3,27,22,24,17,0.9111111111111111,0.27241379310344827,0.9629629629629629,0.5454545454545454,92.0,1.0,True,completed,
+4,NeuralNetwork,ROS,5,0.4,36,22,33,17,0.9124293785310734,0.37896825396825395,0.9722222222222222,0.8636363636363636,120.0,1.0,False,completed,
+4,NeuralNetwork,ADASYN,5,0.4,36,22,33,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+4,NeuralNetwork,SMOTE,5,0.4,36,22,33,17,0.9124293785310734,0.35357142857142854,0.9722222222222222,0.8181818181818182,120.0,1.0,True,completed,
+4,NeuralNetwork,ROS,5,0.5,44,22,41,17,0.9687975646879756,0.25162337662337664,0.9772727272727273,0.5,148.0,1.0,False,completed,
+4,NeuralNetwork,ADASYN,5,0.5,44,22,41,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+4,NeuralNetwork,SMOTE,5,0.5,44,22,41,17,1.0,0.26071428571428573,1.0,0.5,148.0,1.0,True,completed,
+4,NeuralNetwork,ROS,5,0.6,53,22,50,17,0.8834541062801932,0.2361111111111111,0.9622641509433962,0.7727272727272727,188.0,1.0,False,completed,
+4,NeuralNetwork,ADASYN,5,0.6,53,22,50,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+4,NeuralNetwork,SMOTE,5,0.6,53,22,50,17,0.9139784946236559,0.3194444444444444,0.9811320754716981,0.8181818181818182,188.0,1.0,True,completed,
+4,NeuralNetwork,ROS,5,0.7,62,22,56,17,1.0,0.29201680672268904,1.0,0.7272727272727273,216.0,1.0,False,completed,
+4,NeuralNetwork,ADASYN,5,0.7,62,22,56,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+4,NeuralNetwork,SMOTE,5,0.7,62,22,56,17,1.0,0.3,1.0,0.7727272727272727,216.0,1.0,True,completed,
+4,NeuralNetwork,ROS,5,0.8,72,22,61,17,0.8793191056910569,0.35357142857142854,0.9583333333333334,0.8181818181818182,252.0,1.0,False,completed,
+4,NeuralNetwork,ADASYN,5,0.8,72,22,61,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+4,NeuralNetwork,SMOTE,5,0.8,72,22,61,17,0.8749523809523809,0.31212121212121213,0.9583333333333334,0.7272727272727273,252.0,1.0,True,completed,
+4,NeuralNetwork,ROS,5,0.9,81,22,65,17,0.9275612617309698,0.2767857142857143,0.9629629629629629,0.7272727272727273,280.0,1.0,False,completed,
+4,NeuralNetwork,ADASYN,5,0.9,81,22,65,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+4,NeuralNetwork,SMOTE,5,0.9,81,22,65,17,0.9275612617309698,0.3130630630630631,0.9629629629629629,0.8181818181818182,280.0,1.0,True,completed,
+4,NeuralNetwork,ROS,5,1.0,89,22,67,17,0.9281337535014006,0.3368421052631579,0.9662921348314607,0.8636363636363636,312.0,1.0,False,completed,
+4,NeuralNetwork,ADASYN,5,1.0,89,22,67,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+4,NeuralNetwork,SMOTE,5,1.0,89,22,67,17,0.9281337535014006,0.3368421052631579,0.9662921348314607,0.8636363636363636,312.0,1.0,True,completed,
+4,NeuralNetwork,ROS,6,0.2,18,22,15,17,1.0,0.2,1.0,0.6363636363636364,56.0,1.0,False,completed,
+4,NeuralNetwork,ADASYN,6,0.2,18,22,15,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+4,NeuralNetwork,SMOTE,6,0.2,18,22,15,17,1.0,0.2,1.0,0.6363636363636364,56.0,1.0,True,completed,
+4,NeuralNetwork,ROS,6,0.3,27,22,24,17,1.0,0.29403409090909094,1.0,0.6818181818181818,84.0,1.0,False,completed,
+4,NeuralNetwork,ADASYN,6,0.3,27,22,24,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+4,NeuralNetwork,SMOTE,6,0.3,27,22,24,17,1.0,0.2768817204301075,1.0,0.6363636363636364,84.0,1.0,True,completed,
+4,NeuralNetwork,ROS,6,0.4,36,22,33,17,0.9126984126984127,0.3952380952380952,0.9722222222222222,0.8181818181818182,128.0,1.0,False,completed,
+4,NeuralNetwork,ADASYN,6,0.4,36,22,33,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+4,NeuralNetwork,SMOTE,6,0.4,36,22,33,17,0.9126984126984127,0.3952380952380952,0.9722222222222222,0.8181818181818182,128.0,1.0,True,completed,
+4,NeuralNetwork,ROS,6,0.5,44,22,41,17,1.0,0.33712121212121215,1.0,0.7272727272727273,148.0,1.0,False,completed,
+4,NeuralNetwork,ADASYN,6,0.5,44,22,41,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+4,NeuralNetwork,SMOTE,6,0.5,44,22,41,17,1.0,0.34558823529411764,1.0,0.7727272727272727,148.0,1.0,True,completed,
+4,NeuralNetwork,ROS,6,0.6,53,22,50,17,0.8883838383838384,0.303125,0.9622641509433962,0.6818181818181818,184.0,1.0,False,completed,
+4,NeuralNetwork,ADASYN,6,0.6,53,22,50,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+4,NeuralNetwork,SMOTE,6,0.6,53,22,50,17,0.8883838383838384,0.303125,0.9622641509433962,0.6818181818181818,184.0,1.0,True,completed,
+4,NeuralNetwork,ROS,6,0.7,62,22,56,17,0.9783882783882785,0.37896825396825395,0.9838709677419355,0.8636363636363636,212.0,1.0,False,completed,
+4,NeuralNetwork,ADASYN,6,0.7,62,22,56,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+4,NeuralNetwork,SMOTE,6,0.7,62,22,56,17,0.9783882783882785,0.35357142857142854,0.9838709677419355,0.8181818181818182,212.0,1.0,True,completed,
+4,NeuralNetwork,ROS,6,0.8,72,22,61,17,0.8793191056910569,0.35357142857142854,0.9583333333333334,0.8181818181818182,252.0,1.0,False,completed,
+4,NeuralNetwork,ADASYN,6,0.8,72,22,61,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+4,NeuralNetwork,SMOTE,6,0.8,72,22,61,17,0.8793191056910569,0.35357142857142854,0.9583333333333334,0.8181818181818182,252.0,1.0,True,completed,
+4,NeuralNetwork,ROS,6,0.9,81,22,65,17,0.9275612617309698,0.3232323232323232,0.9629629629629629,0.7272727272727273,280.0,1.0,False,completed,
+4,NeuralNetwork,ADASYN,6,0.9,81,22,65,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+4,NeuralNetwork,SMOTE,6,0.9,81,22,65,17,0.9275612617309698,0.3232323232323232,0.9629629629629629,0.7272727272727273,280.0,1.0,True,completed,
+4,NeuralNetwork,ROS,6,1.0,89,22,67,17,0.9281337535014006,0.35357142857142854,0.9662921348314607,0.8181818181818182,312.0,1.0,False,completed,
+4,NeuralNetwork,ADASYN,6,1.0,89,22,67,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+4,NeuralNetwork,SMOTE,6,1.0,89,22,67,17,0.9281337535014006,0.35357142857142854,0.9662921348314607,0.8181818181818182,312.0,1.0,True,completed,
+4,NeuralNetwork,ROS,7,0.2,18,22,15,17,0.9074074074074073,0.20833333333333334,0.9444444444444444,0.6818181818181818,56.0,1.0,False,completed,
+4,NeuralNetwork,ADASYN,7,0.2,18,22,15,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+4,NeuralNetwork,SMOTE,7,0.2,18,22,15,17,0.9074074074074073,0.2708333333333333,0.9444444444444444,0.5909090909090909,56.0,1.0,True,completed,
+4,NeuralNetwork,ROS,7,0.3,27,22,24,17,0.9105691056910569,0.34558823529411764,0.9629629629629629,0.7727272727272727,84.0,1.0,False,completed,
+4,NeuralNetwork,ADASYN,7,0.3,27,22,24,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+4,NeuralNetwork,SMOTE,7,0.3,27,22,24,17,0.9105691056910569,0.34558823529411764,0.9629629629629629,0.7727272727272727,84.0,1.0,True,completed,
+4,NeuralNetwork,ROS,7,0.4,36,22,33,17,1.0,0.21621621621621623,1.0,0.7272727272727273,124.0,1.0,False,completed,
+4,NeuralNetwork,ADASYN,7,0.4,36,22,33,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+4,NeuralNetwork,SMOTE,7,0.4,36,22,33,17,1.0,0.25946969696969696,1.0,0.6363636363636364,124.0,1.0,True,completed,
+4,NeuralNetwork,ROS,7,0.5,44,22,41,17,0.9133333333333333,0.35357142857142854,0.9772727272727273,0.8181818181818182,152.0,1.0,False,completed,
+4,NeuralNetwork,ADASYN,7,0.5,44,22,41,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+4,NeuralNetwork,SMOTE,7,0.5,44,22,41,17,0.9133333333333333,0.37142857142857144,0.9772727272727273,0.8181818181818182,152.0,1.0,True,completed,
+4,NeuralNetwork,ROS,7,0.6,53,22,50,17,0.9139194139194139,0.29403409090909094,0.9811320754716981,0.6818181818181818,184.0,1.0,False,completed,
+4,NeuralNetwork,ADASYN,7,0.6,53,22,50,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+4,NeuralNetwork,SMOTE,7,0.6,53,22,50,17,0.9139194139194139,0.2768817204301075,0.9811320754716981,0.6363636363636364,184.0,1.0,True,completed,
+4,NeuralNetwork,ROS,7,0.7,62,22,56,17,0.892718916303822,0.34558823529411764,0.967741935483871,0.7727272727272727,216.0,1.0,False,completed,
+4,NeuralNetwork,ADASYN,7,0.7,62,22,56,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+4,NeuralNetwork,SMOTE,7,0.7,62,22,56,17,0.892718916303822,0.34558823529411764,0.967741935483871,0.7727272727272727,216.0,1.0,True,completed,
+4,NeuralNetwork,ROS,7,0.8,72,22,61,17,0.8934676434676434,0.34558823529411764,0.9722222222222222,0.7727272727272727,256.0,1.0,False,completed,
+4,NeuralNetwork,ADASYN,7,0.8,72,22,61,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+4,NeuralNetwork,SMOTE,7,0.8,72,22,61,17,0.8934676434676434,0.33169934640522875,0.9722222222222222,0.7727272727272727,256.0,1.0,True,completed,
+4,NeuralNetwork,ROS,7,0.9,81,22,65,17,0.9275612617309698,0.40990990990990994,0.9629629629629629,0.9090909090909091,280.0,1.0,False,completed,
+4,NeuralNetwork,ADASYN,7,0.9,81,22,65,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+4,NeuralNetwork,SMOTE,7,0.9,81,22,65,17,0.9275612617309698,0.3368421052631579,0.9629629629629629,0.8636363636363636,280.0,1.0,True,completed,
+4,NeuralNetwork,ROS,7,1.0,89,22,67,17,0.9281337535014006,0.37896825396825395,0.9662921348314607,0.8636363636363636,312.0,1.0,False,completed,
+4,NeuralNetwork,ADASYN,7,1.0,89,22,67,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+4,NeuralNetwork,SMOTE,7,1.0,89,22,67,17,0.9281337535014006,0.37896825396825395,0.9662921348314607,0.8636363636363636,312.0,1.0,True,completed,
+4,NeuralNetwork,ROS,8,0.2,18,22,15,17,1.0,0.16071428571428573,1.0,0.4090909090909091,56.0,1.0,False,completed,
+4,NeuralNetwork,ADASYN,8,0.2,18,22,15,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+4,NeuralNetwork,SMOTE,8,0.2,18,22,15,17,1.0,0.16071428571428573,1.0,0.4090909090909091,56.0,1.0,True,completed,
+4,NeuralNetwork,ROS,8,0.3,27,22,24,17,0.9108527131782945,0.33712121212121215,0.9629629629629629,0.7272727272727273,88.0,1.0,False,completed,
+4,NeuralNetwork,ADASYN,8,0.3,27,22,24,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+4,NeuralNetwork,SMOTE,8,0.3,27,22,24,17,0.9108527131782945,0.3142361111111111,0.9629629629629629,0.6818181818181818,88.0,1.0,True,completed,
+4,NeuralNetwork,ROS,8,0.4,36,22,33,17,1.0,0.20588235294117646,1.0,0.6363636363636364,120.0,1.0,False,completed,
+4,NeuralNetwork,ADASYN,8,0.4,36,22,33,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+4,NeuralNetwork,SMOTE,8,0.4,36,22,33,17,1.0,0.21428571428571427,1.0,0.6818181818181818,120.0,1.0,True,completed,
+4,NeuralNetwork,ROS,8,0.5,44,22,41,17,0.91324200913242,0.30833333333333335,0.9772727272727273,0.5909090909090909,148.0,1.0,False,completed,
+4,NeuralNetwork,ADASYN,8,0.5,44,22,41,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+4,NeuralNetwork,SMOTE,8,0.5,44,22,41,17,0.91324200913242,0.30833333333333335,0.9772727272727273,0.5909090909090909,148.0,1.0,True,completed,
+4,NeuralNetwork,ROS,8,0.6,53,22,50,17,1.0,0.35357142857142854,1.0,0.8181818181818182,180.0,1.0,False,completed,
+4,NeuralNetwork,ADASYN,8,0.6,53,22,50,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+4,NeuralNetwork,SMOTE,8,0.6,53,22,50,17,1.0,0.303125,1.0,0.6818181818181818,180.0,1.0,True,completed,
+4,NeuralNetwork,ROS,8,0.7,62,22,56,17,0.9143730886850153,0.29403409090909094,0.9838709677419355,0.6818181818181818,220.0,1.0,False,completed,
+4,NeuralNetwork,ADASYN,8,0.7,62,22,56,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+4,NeuralNetwork,SMOTE,8,0.7,62,22,56,17,0.9143730886850153,0.28445747800586507,0.9838709677419355,0.6363636363636364,220.0,1.0,True,completed,
+4,NeuralNetwork,ROS,8,0.8,72,22,61,17,0.8793191056910569,0.34558823529411764,0.9583333333333334,0.7727272727272727,252.0,1.0,False,completed,
+4,NeuralNetwork,ADASYN,8,0.8,72,22,61,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+4,NeuralNetwork,SMOTE,8,0.8,72,22,61,17,0.8793191056910569,0.31212121212121213,0.9583333333333334,0.7272727272727273,252.0,1.0,True,completed,
+4,NeuralNetwork,ROS,8,0.9,81,22,65,17,0.9275612617309698,0.37142857142857144,0.9629629629629629,0.8181818181818182,280.0,1.0,False,completed,
+4,NeuralNetwork,ADASYN,8,0.9,81,22,65,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+4,NeuralNetwork,SMOTE,8,0.9,81,22,65,17,0.9275612617309698,0.4027777777777778,0.9629629629629629,0.8636363636363636,280.0,1.0,True,completed,
+4,NeuralNetwork,ROS,8,1.0,89,22,67,17,0.9281337535014006,0.3055555555555555,0.9662921348314607,0.7727272727272727,312.0,1.0,False,completed,
+4,NeuralNetwork,ADASYN,8,1.0,89,22,67,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+4,NeuralNetwork,SMOTE,8,1.0,89,22,67,17,0.9281337535014006,0.2936507936507936,0.9662921348314607,0.7727272727272727,312.0,1.0,True,completed,
+4,NeuralNetwork,ROS,9,0.2,18,22,15,17,1.0,0.3119047619047619,1.0,0.7727272727272727,48.0,1.0,False,completed,
+4,NeuralNetwork,ADASYN,9,0.2,18,22,15,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+4,NeuralNetwork,SMOTE,9,0.2,18,22,15,17,1.0,0.35357142857142854,1.0,0.8181818181818182,48.0,1.0,True,completed,
+4,NeuralNetwork,ROS,9,0.3,27,22,24,17,0.9105691056910569,0.328125,0.9629629629629629,0.6818181818181818,84.0,1.0,False,completed,
+4,NeuralNetwork,ADASYN,9,0.3,27,22,24,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+4,NeuralNetwork,SMOTE,9,0.3,27,22,24,17,0.9105691056910569,0.328125,0.9629629629629629,0.6818181818181818,84.0,1.0,True,completed,
+4,NeuralNetwork,ROS,9,0.4,36,22,33,17,0.9124293785310734,0.328125,0.9722222222222222,0.6818181818181818,120.0,1.0,False,completed,
+4,NeuralNetwork,ADASYN,9,0.4,36,22,33,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+4,NeuralNetwork,SMOTE,9,0.4,36,22,33,17,0.9124293785310734,0.34598214285714285,0.9722222222222222,0.6818181818181818,120.0,1.0,True,completed,
+4,NeuralNetwork,ROS,9,0.5,44,22,41,17,1.0,0.6452380952380952,1.0,0.8636363636363636,148.0,1.0,False,completed,
+4,NeuralNetwork,ADASYN,9,0.5,44,22,41,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+4,NeuralNetwork,SMOTE,9,0.5,44,22,41,17,1.0,0.3232323232323232,1.0,0.7272727272727273,148.0,1.0,True,completed,
+4,NeuralNetwork,ROS,9,0.6,53,22,50,17,0.9139194139194139,0.2745535714285714,0.9811320754716981,0.6363636363636364,184.0,1.0,False,completed,
+4,NeuralNetwork,ADASYN,9,0.6,53,22,50,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+4,NeuralNetwork,SMOTE,9,0.6,53,22,50,17,0.9139194139194139,0.328125,0.9811320754716981,0.6818181818181818,184.0,1.0,True,completed,
+4,NeuralNetwork,ROS,9,0.7,62,22,56,17,0.9619047619047619,0.34558823529411764,0.9838709677419355,0.7727272727272727,212.0,1.0,False,completed,
+4,NeuralNetwork,ADASYN,9,0.7,62,22,56,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+4,NeuralNetwork,SMOTE,9,0.7,62,22,56,17,0.9619047619047619,0.31212121212121213,0.9838709677419355,0.7272727272727273,212.0,1.0,True,completed,
+4,NeuralNetwork,ROS,9,0.8,72,22,61,17,0.8793191056910569,0.34558823529411764,0.9583333333333334,0.7727272727272727,252.0,1.0,False,completed,
+4,NeuralNetwork,ADASYN,9,0.8,72,22,61,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+4,NeuralNetwork,SMOTE,9,0.8,72,22,61,17,0.8749523809523809,0.34558823529411764,0.9583333333333334,0.7727272727272727,252.0,1.0,True,completed,
+4,NeuralNetwork,ROS,9,0.9,81,22,65,17,0.9275612617309698,0.3232323232323232,0.9629629629629629,0.7272727272727273,280.0,1.0,False,completed,
+4,NeuralNetwork,ADASYN,9,0.9,81,22,65,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+4,NeuralNetwork,SMOTE,9,0.9,81,22,65,17,0.9275612617309698,0.261437908496732,0.9629629629629629,0.6818181818181818,280.0,1.0,True,completed,
+4,NeuralNetwork,ROS,9,1.0,89,22,67,17,0.9281337535014006,0.35357142857142854,0.9662921348314607,0.8181818181818182,312.0,1.0,False,completed,
+4,NeuralNetwork,ADASYN,9,1.0,89,22,67,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+4,NeuralNetwork,SMOTE,9,1.0,89,22,67,17,0.9281337535014006,0.34558823529411764,0.9662921348314607,0.7727272727272727,312.0,1.0,True,completed,
+4,NeuralNetwork,ROS,10,0.2,18,22,15,17,0.9057971014492754,0.3142361111111111,0.9444444444444444,0.6818181818181818,48.0,1.0,False,completed,
+4,NeuralNetwork,ADASYN,10,0.2,18,22,15,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+4,NeuralNetwork,SMOTE,10,0.2,18,22,15,17,0.9057971014492754,0.3142361111111111,0.9444444444444444,0.6818181818181818,48.0,1.0,True,completed,
+4,NeuralNetwork,ROS,10,0.3,27,22,24,17,0.9113475177304964,0.2,0.9629629629629629,0.6363636363636364,96.0,1.0,False,completed,
+4,NeuralNetwork,ADASYN,10,0.3,27,22,24,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+4,NeuralNetwork,SMOTE,10,0.3,27,22,24,17,0.9113475177304964,0.2,0.9629629629629629,0.6363636363636364,96.0,1.0,True,completed,
+4,NeuralNetwork,ROS,10,0.4,36,22,33,17,1.0,0.21212121212121213,1.0,0.6363636363636364,120.0,1.0,False,completed,
+4,NeuralNetwork,ADASYN,10,0.4,36,22,33,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+4,NeuralNetwork,SMOTE,10,0.4,36,22,33,17,1.0,0.33712121212121215,1.0,0.7272727272727273,120.0,1.0,True,completed,
+4,NeuralNetwork,ROS,10,0.5,44,22,41,17,1.0,0.33640552995391704,1.0,0.6363636363636364,152.0,1.0,False,completed,
+4,NeuralNetwork,ADASYN,10,0.5,44,22,41,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+4,NeuralNetwork,SMOTE,10,0.5,44,22,41,17,1.0,0.328125,1.0,0.6818181818181818,152.0,1.0,True,completed,
+4,NeuralNetwork,ROS,10,0.6,53,22,50,17,0.9694749694749695,0.37142857142857144,0.9811320754716981,0.8181818181818182,184.0,1.0,False,completed,
+4,NeuralNetwork,ADASYN,10,0.6,53,22,50,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+4,NeuralNetwork,SMOTE,10,0.6,53,22,50,17,1.0,0.33169934640522875,1.0,0.7727272727272727,184.0,1.0,True,completed,
+4,NeuralNetwork,ROS,10,0.7,62,22,56,17,0.9143730886850153,0.303125,0.9838709677419355,0.6818181818181818,220.0,1.0,False,completed,
+4,NeuralNetwork,ADASYN,10,0.7,62,22,56,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+4,NeuralNetwork,SMOTE,10,0.7,62,22,56,17,0.9143730886850153,0.3232323232323232,0.9838709677419355,0.7272727272727273,220.0,1.0,True,completed,
+4,NeuralNetwork,ROS,10,0.8,72,22,61,17,0.8793191056910569,0.37142857142857144,0.9583333333333334,0.8181818181818182,252.0,1.0,False,completed,
+4,NeuralNetwork,ADASYN,10,0.8,72,22,61,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+4,NeuralNetwork,SMOTE,10,0.8,72,22,61,17,0.8793191056910569,0.37142857142857144,0.9583333333333334,0.8181818181818182,252.0,1.0,True,completed,
+4,NeuralNetwork,ROS,10,0.9,81,22,65,17,0.9275612617309698,0.32972972972972975,0.9629629629629629,0.8181818181818182,280.0,1.0,False,completed,
+4,NeuralNetwork,ADASYN,10,0.9,81,22,65,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+4,NeuralNetwork,SMOTE,10,0.9,81,22,65,17,0.9275612617309698,0.3368421052631579,0.9629629629629629,0.8636363636363636,280.0,1.0,True,completed,
+4,NeuralNetwork,ROS,10,1.0,89,22,67,17,0.9281337535014006,0.3130630630630631,0.9662921348314607,0.8181818181818182,312.0,1.0,False,completed,
+4,NeuralNetwork,ADASYN,10,1.0,89,22,67,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+4,NeuralNetwork,SMOTE,10,1.0,89,22,67,17,0.9281337535014006,0.3130630630630631,0.9662921348314607,0.8181818181818182,312.0,1.0,True,completed,
+5,NeuralNetwork,ROS,1,0.2,18,22,13,17,0.9253333333333333,0.2696969696969697,0.9444444444444444,0.6818181818181818,65.0,1.0,False,completed,
+5,NeuralNetwork,ADASYN,1,0.2,18,22,13,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+5,NeuralNetwork,SMOTE,1,0.2,18,22,13,17,0.9253333333333333,0.2496969696969697,0.9444444444444444,0.6818181818181818,65.0,1.0,True,completed,
+5,NeuralNetwork,ROS,1,0.3,27,22,22,17,1.0,0.18181818181818182,1.0,0.6818181818181818,95.0,1.0,False,completed,
+5,NeuralNetwork,ADASYN,1,0.3,27,22,22,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+5,NeuralNetwork,SMOTE,1,0.3,27,22,22,17,1.0,0.18181818181818182,1.0,0.6818181818181818,95.0,1.0,True,completed,
+5,NeuralNetwork,ROS,1,0.4,36,22,33,17,1.0,0.2375,1.0,0.7272727272727273,140.0,1.0,False,completed,
+5,NeuralNetwork,ADASYN,1,0.4,36,22,33,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+5,NeuralNetwork,SMOTE,1,0.4,36,22,33,17,1.0,0.2375,1.0,0.7272727272727273,140.0,1.0,True,completed,
+5,NeuralNetwork,ROS,1,0.5,44,22,41,17,1.0,0.23181818181818184,1.0,0.7272727272727273,180.0,1.0,False,completed,
+5,NeuralNetwork,ADASYN,1,0.5,44,22,41,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+5,NeuralNetwork,SMOTE,1,0.5,44,22,41,17,1.0,0.23181818181818184,1.0,0.7272727272727273,180.0,1.0,True,completed,
+5,NeuralNetwork,ROS,1,0.6,53,22,50,17,0.9310861423220974,0.2875,0.9811320754716981,0.7272727272727273,225.0,1.0,False,completed,
+5,NeuralNetwork,ADASYN,1,0.6,53,22,50,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+5,NeuralNetwork,SMOTE,1,0.6,53,22,50,17,0.9310861423220974,0.2875,0.9811320754716981,0.7272727272727273,225.0,1.0,True,completed,
+5,NeuralNetwork,ROS,1,0.7,62,22,56,17,0.9313531353135314,0.24848484848484848,0.9838709677419355,0.7272727272727273,255.0,1.0,False,completed,
+5,NeuralNetwork,ADASYN,1,0.7,62,22,56,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+5,NeuralNetwork,SMOTE,1,0.7,62,22,56,17,0.9313531353135314,0.24848484848484848,0.9838709677419355,0.7272727272727273,255.0,1.0,True,completed,
+5,NeuralNetwork,ROS,1,0.8,72,22,61,17,0.9696267696267696,0.30178571428571427,0.9861111111111112,0.7727272727272727,280.0,1.0,False,completed,
+5,NeuralNetwork,ADASYN,1,0.8,72,22,61,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+5,NeuralNetwork,SMOTE,1,0.8,72,22,61,17,0.9696267696267696,0.40178571428571425,0.9861111111111112,0.8181818181818182,280.0,1.0,True,completed,
+5,NeuralNetwork,ROS,1,0.9,81,22,65,17,0.9370800334168756,0.48083333333333333,0.9753086419753086,0.8636363636363636,315.0,1.0,False,completed,
+5,NeuralNetwork,ADASYN,1,0.9,81,22,65,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+5,NeuralNetwork,SMOTE,1,0.9,81,22,65,17,0.9370800334168756,0.5017857142857143,0.9753086419753086,0.8636363636363636,315.0,1.0,True,completed,
+5,NeuralNetwork,ROS,1,1.0,89,22,67,17,0.9372615937005634,0.25416666666666665,0.9775280898876404,0.7272727272727273,355.0,1.0,False,completed,
+5,NeuralNetwork,ADASYN,1,1.0,89,22,67,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+5,NeuralNetwork,SMOTE,1,1.0,89,22,67,17,0.9319148936170212,0.33416666666666667,0.9775280898876404,0.7727272727272727,355.0,1.0,True,completed,
+5,NeuralNetwork,ROS,2,0.2,18,22,13,17,1.0,0.2375,1.0,0.7272727272727273,55.0,1.0,False,completed,
+5,NeuralNetwork,ADASYN,2,0.2,18,22,13,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+5,NeuralNetwork,SMOTE,2,0.2,18,22,13,17,1.0,0.2375,1.0,0.7272727272727273,55.0,1.0,True,completed,
+5,NeuralNetwork,ROS,2,0.3,27,22,22,17,0.927927927927928,0.16,0.9629629629629629,0.5454545454545454,95.0,1.0,False,completed,
+5,NeuralNetwork,ADASYN,2,0.3,27,22,22,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+5,NeuralNetwork,SMOTE,2,0.3,27,22,22,17,0.927927927927928,0.16774193548387098,0.9629629629629629,0.5909090909090909,95.0,1.0,True,completed,
+5,NeuralNetwork,ROS,2,0.4,36,22,33,17,0.929559748427673,0.17142857142857143,0.9722222222222222,0.6818181818181818,135.0,1.0,False,completed,
+5,NeuralNetwork,ADASYN,2,0.4,36,22,33,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+5,NeuralNetwork,SMOTE,2,0.4,36,22,33,17,1.0,0.23181818181818184,1.0,0.7272727272727273,135.0,1.0,True,completed,
+5,NeuralNetwork,ROS,2,0.5,44,22,39,17,0.9304347826086957,0.2446428571428571,0.9772727272727273,0.7272727272727273,175.0,1.0,False,completed,
+5,NeuralNetwork,ADASYN,2,0.5,44,22,39,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+5,NeuralNetwork,SMOTE,2,0.5,44,22,39,17,0.9304347826086957,0.2446428571428571,0.9772727272727273,0.7272727272727273,175.0,1.0,True,completed,
+5,NeuralNetwork,ROS,2,0.6,53,22,50,17,0.9576470588235294,0.23181818181818184,0.9811320754716981,0.7272727272727273,215.0,1.0,False,completed,
+5,NeuralNetwork,ADASYN,2,0.6,53,22,50,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+5,NeuralNetwork,SMOTE,2,0.6,53,22,50,17,1.0,0.23181818181818184,1.0,0.7272727272727273,215.0,1.0,True,completed,
+5,NeuralNetwork,ROS,2,0.7,62,22,56,17,1.0,0.33416666666666667,1.0,0.7727272727272727,240.0,1.0,False,completed,
+5,NeuralNetwork,ADASYN,2,0.7,62,22,56,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+5,NeuralNetwork,SMOTE,2,0.7,62,22,56,17,0.9312280701754385,0.33416666666666667,0.9838709677419355,0.7727272727272727,240.0,1.0,True,completed,
+5,NeuralNetwork,ROS,2,0.8,72,22,61,17,0.9644444444444445,0.30178571428571427,0.9861111111111112,0.7727272727272727,285.0,1.0,False,completed,
+5,NeuralNetwork,ADASYN,2,0.8,72,22,61,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+5,NeuralNetwork,SMOTE,2,0.8,72,22,61,17,0.9644444444444445,0.33416666666666667,0.9861111111111112,0.7727272727272727,285.0,1.0,True,completed,
+5,NeuralNetwork,ROS,2,0.9,81,22,65,17,0.9370800334168756,0.25416666666666665,0.9753086419753086,0.7272727272727273,315.0,1.0,False,completed,
+5,NeuralNetwork,ADASYN,2,0.9,81,22,65,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+5,NeuralNetwork,SMOTE,2,0.9,81,22,65,17,0.9370800334168756,0.40178571428571425,0.9753086419753086,0.8181818181818182,315.0,1.0,True,completed,
+5,NeuralNetwork,ROS,2,1.0,89,22,67,17,0.9372615937005634,0.25416666666666665,0.9775280898876404,0.7272727272727273,355.0,1.0,False,completed,
+5,NeuralNetwork,ADASYN,2,1.0,89,22,67,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+5,NeuralNetwork,SMOTE,2,1.0,89,22,67,17,0.9372615937005634,0.33416666666666667,0.9775280898876404,0.7727272727272727,355.0,1.0,True,completed,
+5,NeuralNetwork,ROS,3,0.2,18,22,13,17,0.9246376811594204,0.2696969696969697,0.9444444444444444,0.6818181818181818,60.0,1.0,False,completed,
+5,NeuralNetwork,ADASYN,3,0.2,18,22,13,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+5,NeuralNetwork,SMOTE,3,0.2,18,22,13,17,0.9246376811594204,0.2496969696969697,0.9444444444444444,0.6818181818181818,60.0,1.0,True,completed,
+5,NeuralNetwork,ROS,3,0.3,27,22,22,17,0.9282051282051281,0.25416666666666665,0.9629629629629629,0.7272727272727273,100.0,1.0,False,completed,
+5,NeuralNetwork,ADASYN,3,0.3,27,22,22,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+5,NeuralNetwork,SMOTE,3,0.3,27,22,22,17,0.9282051282051281,0.33416666666666667,0.9629629629629629,0.7727272727272727,100.0,1.0,True,completed,
+5,NeuralNetwork,ROS,3,0.4,36,22,31,17,1.0,0.3475,1.0,0.7727272727272727,135.0,1.0,False,completed,
+5,NeuralNetwork,ADASYN,3,0.4,36,22,31,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+5,NeuralNetwork,SMOTE,3,0.4,36,22,31,17,1.0,0.33416666666666667,1.0,0.7727272727272727,135.0,1.0,True,completed,
+5,NeuralNetwork,ROS,3,0.5,44,22,41,17,1.0,0.2446428571428571,1.0,0.7272727272727273,170.0,1.0,False,completed,
+5,NeuralNetwork,ADASYN,3,0.5,44,22,41,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+5,NeuralNetwork,SMOTE,3,0.5,44,22,41,17,1.0,0.1875,1.0,0.6818181818181818,170.0,1.0,True,completed,
+5,NeuralNetwork,ROS,3,0.6,53,22,50,17,0.9310861423220974,0.3779761904761904,0.9811320754716981,0.7727272727272727,225.0,1.0,False,completed,
+5,NeuralNetwork,ADASYN,3,0.6,53,22,50,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+5,NeuralNetwork,SMOTE,3,0.6,53,22,50,17,0.9310861423220974,0.18181818181818182,0.9811320754716981,0.6818181818181818,225.0,1.0,True,completed,
+5,NeuralNetwork,ROS,3,0.7,63,22,57,17,0.9532467532467532,0.1875,0.9841269841269841,0.6818181818181818,255.0,1.0,False,completed,
+5,NeuralNetwork,ADASYN,3,0.7,63,22,57,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+5,NeuralNetwork,SMOTE,3,0.7,63,22,57,17,0.9532467532467532,0.1875,0.9841269841269841,0.6818181818181818,255.0,1.0,True,completed,
+5,NeuralNetwork,ROS,3,0.8,71,22,61,17,0.9292575745894688,0.4208333333333333,0.971830985915493,0.8181818181818182,275.0,1.0,False,completed,
+5,NeuralNetwork,ADASYN,3,0.8,71,22,61,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+5,NeuralNetwork,SMOTE,3,0.8,71,22,61,17,0.9292575745894688,0.4208333333333333,0.971830985915493,0.8181818181818182,275.0,1.0,True,completed,
+5,NeuralNetwork,ROS,3,0.9,81,22,65,17,0.9370800334168756,0.4208333333333333,0.9753086419753086,0.8181818181818182,315.0,1.0,False,completed,
+5,NeuralNetwork,ADASYN,3,0.9,81,22,65,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+5,NeuralNetwork,SMOTE,3,0.9,81,22,65,17,0.9370800334168756,0.4208333333333333,0.9753086419753086,0.8181818181818182,315.0,1.0,True,completed,
+5,NeuralNetwork,ROS,3,1.0,89,22,67,17,0.9372615937005634,0.24313725490196075,0.9775280898876404,0.7272727272727273,355.0,1.0,False,completed,
+5,NeuralNetwork,ADASYN,3,1.0,89,22,67,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+5,NeuralNetwork,SMOTE,3,1.0,89,22,67,17,0.9372615937005634,0.33416666666666667,0.9775280898876404,0.7727272727272727,355.0,1.0,True,completed,
+5,NeuralNetwork,ROS,4,0.2,18,22,13,17,0.9238095238095237,0.3265734265734266,0.9444444444444444,0.5909090909090909,55.0,1.0,False,completed,
+5,NeuralNetwork,ADASYN,4,0.2,18,22,13,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+5,NeuralNetwork,SMOTE,4,0.2,18,22,13,17,0.9238095238095237,0.26814814814814814,0.9444444444444444,0.5454545454545454,55.0,1.0,True,completed,
+5,NeuralNetwork,ROS,4,0.3,27,22,22,17,0.9284552845528455,0.267741935483871,0.9629629629629629,0.6363636363636364,105.0,1.0,False,completed,
+5,NeuralNetwork,ADASYN,4,0.3,27,22,22,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+5,NeuralNetwork,SMOTE,4,0.3,27,22,22,17,0.9284552845528455,0.267741935483871,0.9629629629629629,0.6363636363636364,105.0,1.0,True,completed,
+5,NeuralNetwork,ROS,4,0.4,36,22,31,17,0.9298245614035088,0.3564705882352941,0.9722222222222222,0.7727272727272727,145.0,1.0,False,completed,
+5,NeuralNetwork,ADASYN,4,0.4,36,22,31,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+5,NeuralNetwork,SMOTE,4,0.4,36,22,31,17,0.9298245614035088,0.2564705882352941,0.9722222222222222,0.7272727272727273,145.0,1.0,True,completed,
+5,NeuralNetwork,ROS,4,0.5,44,22,39,17,1.0,0.2375,1.0,0.7272727272727273,165.0,1.0,False,completed,
+5,NeuralNetwork,ADASYN,4,0.5,44,22,39,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+5,NeuralNetwork,SMOTE,4,0.5,44,22,39,17,1.0,0.2375,1.0,0.7272727272727273,165.0,1.0,True,completed,
+5,NeuralNetwork,ROS,4,0.6,53,22,48,17,0.9689594356261022,0.1875,0.9811320754716981,0.6818181818181818,205.0,1.0,False,completed,
+5,NeuralNetwork,ADASYN,4,0.6,53,22,48,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+5,NeuralNetwork,SMOTE,4,0.6,53,22,48,17,1.0,0.1875,1.0,0.6818181818181818,205.0,1.0,True,completed,
+5,NeuralNetwork,ROS,4,0.7,63,22,57,17,0.9313531353135314,0.28181818181818186,0.9841269841269841,0.7727272727272727,255.0,1.0,False,completed,
+5,NeuralNetwork,ADASYN,4,0.7,63,22,57,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+5,NeuralNetwork,SMOTE,4,0.7,63,22,57,17,0.9313531353135314,0.2875,0.9841269841269841,0.7727272727272727,255.0,1.0,True,completed,
+5,NeuralNetwork,ROS,4,0.8,72,22,61,17,0.9340712140712141,0.33416666666666667,0.9722222222222222,0.7727272727272727,280.0,1.0,False,completed,
+5,NeuralNetwork,ADASYN,4,0.8,72,22,61,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+5,NeuralNetwork,SMOTE,4,0.8,72,22,61,17,0.9340712140712141,0.34464285714285714,0.9722222222222222,0.7727272727272727,280.0,1.0,True,completed,
+5,NeuralNetwork,ROS,4,0.9,81,22,65,17,0.9370800334168756,0.3484848484848485,0.9753086419753086,0.7727272727272727,315.0,1.0,False,completed,
+5,NeuralNetwork,ADASYN,4,0.9,81,22,65,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+5,NeuralNetwork,SMOTE,4,0.9,81,22,65,17,0.9370800334168756,0.37229437229437223,0.9753086419753086,0.7727272727272727,315.0,1.0,True,completed,
+5,NeuralNetwork,ROS,4,1.0,89,22,67,17,0.9372615937005634,0.2446428571428571,0.9775280898876404,0.7272727272727273,355.0,1.0,False,completed,
+5,NeuralNetwork,ADASYN,4,1.0,89,22,67,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+5,NeuralNetwork,SMOTE,4,1.0,89,22,67,17,0.9372615937005634,0.2446428571428571,0.9775280898876404,0.7272727272727273,355.0,1.0,True,completed,
+5,NeuralNetwork,ROS,5,0.2,18,22,15,17,0.9259259259259259,0.175,0.9444444444444444,0.6363636363636364,70.0,1.0,False,completed,
+5,NeuralNetwork,ADASYN,5,0.2,18,22,15,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+5,NeuralNetwork,SMOTE,5,0.2,18,22,15,17,0.9259259259259259,0.175,0.9444444444444444,0.6363636363636364,70.0,1.0,True,completed,
+5,NeuralNetwork,ROS,5,0.3,27,22,22,17,0.9282051282051281,0.25416666666666665,0.9629629629629629,0.7272727272727273,100.0,1.0,False,completed,
+5,NeuralNetwork,ADASYN,5,0.3,27,22,22,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+5,NeuralNetwork,SMOTE,5,0.3,27,22,22,17,0.9282051282051281,0.24848484848484848,0.9629629629629629,0.7272727272727273,100.0,1.0,True,completed,
+5,NeuralNetwork,ROS,5,0.4,36,22,33,17,1.0,0.26749999999999996,1.0,0.7272727272727273,145.0,1.0,False,completed,
+5,NeuralNetwork,ADASYN,5,0.4,36,22,33,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+5,NeuralNetwork,SMOTE,5,0.4,36,22,33,17,1.0,0.1875,1.0,0.6818181818181818,145.0,1.0,True,completed,
+5,NeuralNetwork,ROS,5,0.5,44,22,39,17,0.9304347826086957,0.23181818181818184,0.9772727272727273,0.7272727272727273,175.0,1.0,False,completed,
+5,NeuralNetwork,ADASYN,5,0.5,44,22,39,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+5,NeuralNetwork,SMOTE,5,0.5,44,22,39,17,0.8988795518207283,0.2446428571428571,0.9545454545454546,0.7272727272727273,175.0,1.0,True,completed,
+5,NeuralNetwork,ROS,5,0.6,53,22,48,17,0.9689594356261022,0.2446428571428571,0.9811320754716981,0.7272727272727273,205.0,1.0,False,completed,
+5,NeuralNetwork,ADASYN,5,0.6,53,22,48,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+5,NeuralNetwork,SMOTE,5,0.6,53,22,48,17,1.0,0.2446428571428571,1.0,0.7272727272727273,205.0,1.0,True,completed,
+5,NeuralNetwork,ROS,5,0.7,62,22,56,17,0.9313531353135314,0.1764705882352941,0.9838709677419355,0.6818181818181818,255.0,1.0,False,completed,
+5,NeuralNetwork,ADASYN,5,0.7,62,22,56,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+5,NeuralNetwork,SMOTE,5,0.7,62,22,56,17,0.9313531353135314,0.25416666666666665,0.9838709677419355,0.7272727272727273,255.0,1.0,True,completed,
+5,NeuralNetwork,ROS,5,0.8,71,22,61,17,0.9596638655462186,0.2763888888888889,0.9859154929577465,0.7727272727272727,280.0,1.0,False,completed,
+5,NeuralNetwork,ADASYN,5,0.8,71,22,61,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+5,NeuralNetwork,SMOTE,5,0.8,71,22,61,17,0.9596638655462186,0.2763888888888889,0.9859154929577465,0.7727272727272727,280.0,1.0,True,completed,
+5,NeuralNetwork,ROS,5,0.9,81,22,65,17,0.9370800334168756,0.4208333333333333,0.9753086419753086,0.8181818181818182,315.0,1.0,False,completed,
+5,NeuralNetwork,ADASYN,5,0.9,81,22,65,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+5,NeuralNetwork,SMOTE,5,0.9,81,22,65,17,0.9317333333333334,0.40178571428571425,0.9753086419753086,0.8181818181818182,315.0,1.0,True,completed,
+5,NeuralNetwork,ROS,5,1.0,89,22,67,17,0.9372615937005634,0.40178571428571425,0.9775280898876404,0.8181818181818182,355.0,1.0,False,completed,
+5,NeuralNetwork,ADASYN,5,1.0,89,22,67,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+5,NeuralNetwork,SMOTE,5,1.0,89,22,67,17,0.9372615937005634,0.4208333333333333,0.9775280898876404,0.8181818181818182,355.0,1.0,True,completed,
+5,NeuralNetwork,ROS,6,0.2,18,22,13,17,1.0,0.3304761904761905,1.0,0.6818181818181818,55.0,1.0,False,completed,
+5,NeuralNetwork,ADASYN,6,0.2,18,22,13,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+5,NeuralNetwork,SMOTE,6,0.2,18,22,13,17,1.0,0.3416666666666667,1.0,0.7272727272727273,55.0,1.0,True,completed,
+5,NeuralNetwork,ROS,6,0.3,27,22,22,17,0.9282051282051281,0.30178571428571427,0.9629629629629629,0.7727272727272727,100.0,1.0,False,completed,
+5,NeuralNetwork,ADASYN,6,0.3,27,22,22,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+5,NeuralNetwork,SMOTE,6,0.3,27,22,22,17,0.9282051282051281,0.25416666666666665,0.9629629629629629,0.7272727272727273,100.0,1.0,True,completed,
+5,NeuralNetwork,ROS,6,0.4,36,22,33,17,1.0,0.18181818181818182,1.0,0.6818181818181818,145.0,1.0,False,completed,
+5,NeuralNetwork,ADASYN,6,0.4,36,22,33,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+5,NeuralNetwork,SMOTE,6,0.4,36,22,33,17,1.0,0.18181818181818182,1.0,0.6818181818181818,145.0,1.0,True,completed,
+5,NeuralNetwork,ROS,6,0.5,44,22,39,17,0.9305164319248826,0.25416666666666665,0.9772727272727273,0.7272727272727273,180.0,1.0,False,completed,
+5,NeuralNetwork,ADASYN,6,0.5,44,22,39,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+5,NeuralNetwork,SMOTE,6,0.5,44,22,39,17,0.9305164319248826,0.25416666666666665,0.9772727272727273,0.7272727272727273,180.0,1.0,True,completed,
+5,NeuralNetwork,ROS,6,0.6,53,22,48,17,0.9689594356261022,0.3875,0.9811320754716981,0.7727272727272727,205.0,1.0,False,completed,
+5,NeuralNetwork,ADASYN,6,0.6,53,22,48,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+5,NeuralNetwork,SMOTE,6,0.6,53,22,48,17,0.9689594356261022,0.35416666666666663,0.9811320754716981,0.7727272727272727,205.0,1.0,True,completed,
+5,NeuralNetwork,ROS,6,0.7,62,22,56,17,0.8936646400563927,0.24313725490196075,0.967741935483871,0.7272727272727273,245.0,1.0,False,completed,
+5,NeuralNetwork,ADASYN,6,0.7,62,22,56,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+5,NeuralNetwork,SMOTE,6,0.7,62,22,56,17,0.8936646400563927,0.35416666666666663,0.967741935483871,0.7727272727272727,245.0,1.0,True,completed,
+5,NeuralNetwork,ROS,6,0.8,72,22,61,17,0.9356067809386751,0.35416666666666663,0.9722222222222222,0.7727272727272727,275.0,1.0,False,completed,
+5,NeuralNetwork,ADASYN,6,0.8,72,22,61,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+5,NeuralNetwork,SMOTE,6,0.8,72,22,61,17,0.9304959646823481,0.35416666666666663,0.9722222222222222,0.7727272727272727,275.0,1.0,True,completed,
+5,NeuralNetwork,ROS,6,0.9,81,22,65,17,0.9370800334168756,0.3484848484848485,0.9753086419753086,0.7727272727272727,315.0,1.0,False,completed,
+5,NeuralNetwork,ADASYN,6,0.9,81,22,65,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+5,NeuralNetwork,SMOTE,6,0.9,81,22,65,17,0.9370800334168756,0.37229437229437223,0.9753086419753086,0.7727272727272727,315.0,1.0,True,completed,
+5,NeuralNetwork,ROS,6,1.0,89,22,67,17,0.9372615937005634,0.24848484848484848,0.9775280898876404,0.7272727272727273,355.0,1.0,False,completed,
+5,NeuralNetwork,ADASYN,6,1.0,89,22,67,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+5,NeuralNetwork,SMOTE,6,1.0,89,22,67,17,0.9372615937005634,0.24848484848484848,0.9775280898876404,0.7272727272727273,355.0,1.0,True,completed,
+5,NeuralNetwork,ROS,7,0.2,18,22,15,17,0.9259259259259259,0.3883333333333333,0.9444444444444444,0.7272727272727273,70.0,1.0,False,completed,
+5,NeuralNetwork,ADASYN,7,0.2,18,22,15,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+5,NeuralNetwork,SMOTE,7,0.2,18,22,15,17,0.9259259259259259,0.3883333333333333,0.9444444444444444,0.7272727272727273,70.0,1.0,True,completed,
+5,NeuralNetwork,ROS,7,0.3,27,22,22,17,1.0,0.3083333333333333,1.0,0.6818181818181818,100.0,1.0,False,completed,
+5,NeuralNetwork,ADASYN,7,0.3,27,22,22,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+5,NeuralNetwork,SMOTE,7,0.3,27,22,22,17,1.0,0.255,1.0,0.6818181818181818,100.0,1.0,True,completed,
+5,NeuralNetwork,ROS,7,0.4,36,22,31,17,0.8864367816091955,0.2696969696969697,0.9444444444444444,0.6818181818181818,150.0,1.0,False,completed,
+5,NeuralNetwork,ADASYN,7,0.4,36,22,31,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+5,NeuralNetwork,SMOTE,7,0.4,36,22,31,17,0.9299435028248588,0.2647058823529412,0.9722222222222222,0.6818181818181818,150.0,1.0,True,completed,
+5,NeuralNetwork,ROS,7,0.5,44,22,39,17,0.9302564102564101,0.23896103896103896,0.9772727272727273,0.7272727272727273,165.0,1.0,False,completed,
+5,NeuralNetwork,ADASYN,7,0.5,44,22,39,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+5,NeuralNetwork,SMOTE,7,0.5,44,22,39,17,0.9302564102564101,0.18181818181818182,0.9772727272727273,0.6818181818181818,165.0,1.0,True,completed,
+5,NeuralNetwork,ROS,7,0.6,53,22,50,17,0.8622222222222222,0.2375,0.9622641509433962,0.7272727272727273,230.0,1.0,False,completed,
+5,NeuralNetwork,ADASYN,7,0.6,53,22,50,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+5,NeuralNetwork,SMOTE,7,0.6,53,22,50,17,0.8622222222222222,0.2375,0.9622641509433962,0.7272727272727273,230.0,1.0,True,completed,
+5,NeuralNetwork,ROS,7,0.7,62,22,56,17,0.9312714776632302,0.35416666666666663,0.9838709677419355,0.7727272727272727,245.0,1.0,False,completed,
+5,NeuralNetwork,ADASYN,7,0.7,62,22,56,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+5,NeuralNetwork,SMOTE,7,0.7,62,22,56,17,0.9312714776632302,0.35416666666666663,0.9838709677419355,0.7727272727272727,245.0,1.0,True,completed,
+5,NeuralNetwork,ROS,7,0.8,72,22,61,17,0.8960386473429953,0.24848484848484848,0.9722222222222222,0.7272727272727273,290.0,1.0,False,completed,
+5,NeuralNetwork,ADASYN,7,0.8,72,22,61,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+5,NeuralNetwork,SMOTE,7,0.8,72,22,61,17,0.8960386473429953,0.34464285714285714,0.9722222222222222,0.7727272727272727,290.0,1.0,True,completed,
+5,NeuralNetwork,ROS,7,0.9,81,22,65,17,0.9370800334168756,0.2875,0.9753086419753086,0.7727272727272727,315.0,1.0,False,completed,
+5,NeuralNetwork,ADASYN,7,0.9,81,22,65,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+5,NeuralNetwork,SMOTE,7,0.9,81,22,65,17,0.9370800334168756,0.4208333333333333,0.9753086419753086,0.8181818181818182,315.0,1.0,True,completed,
+5,NeuralNetwork,ROS,7,1.0,89,22,67,17,0.9372615937005634,0.18181818181818182,0.9775280898876404,0.6818181818181818,355.0,1.0,False,completed,
+5,NeuralNetwork,ADASYN,7,1.0,89,22,67,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+5,NeuralNetwork,SMOTE,7,1.0,89,22,67,17,0.9372615937005634,0.24848484848484848,0.9775280898876404,0.7272727272727273,355.0,1.0,True,completed,
+5,NeuralNetwork,ROS,8,0.2,18,22,15,17,0.9246376811594204,0.23440860215053766,0.9444444444444444,0.6363636363636364,60.0,1.0,False,completed,
+5,NeuralNetwork,ADASYN,8,0.2,18,22,15,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+5,NeuralNetwork,SMOTE,8,0.2,18,22,15,17,0.9246376811594204,0.23440860215053766,0.9444444444444444,0.6363636363636364,60.0,1.0,True,completed,
+5,NeuralNetwork,ROS,8,0.3,27,22,24,17,1.0,0.18181818181818182,1.0,0.6818181818181818,105.0,1.0,False,completed,
+5,NeuralNetwork,ADASYN,8,0.3,27,22,24,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+5,NeuralNetwork,SMOTE,8,0.3,27,22,24,17,1.0,0.18181818181818182,1.0,0.6818181818181818,105.0,1.0,True,completed,
+5,NeuralNetwork,ROS,8,0.4,36,22,31,17,0.929559748427673,0.2875,0.9722222222222222,0.7272727272727273,135.0,1.0,False,completed,
+5,NeuralNetwork,ADASYN,8,0.4,36,22,31,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+5,NeuralNetwork,SMOTE,8,0.4,36,22,31,17,0.929559748427673,0.26181818181818184,0.9722222222222222,0.7272727272727273,135.0,1.0,True,completed,
+5,NeuralNetwork,ROS,8,0.5,44,22,39,17,1.0,0.24731182795698925,1.0,0.6818181818181818,170.0,1.0,False,completed,
+5,NeuralNetwork,ADASYN,8,0.5,44,22,39,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+5,NeuralNetwork,SMOTE,8,0.5,44,22,39,17,1.0,0.32731182795698927,1.0,0.7272727272727273,170.0,1.0,True,completed,
+5,NeuralNetwork,ROS,8,0.6,53,22,48,17,0.899883855981417,0.3177880184331797,0.9622641509433962,0.7272727272727273,210.0,1.0,False,completed,
+5,NeuralNetwork,ADASYN,8,0.6,53,22,48,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+5,NeuralNetwork,SMOTE,8,0.6,53,22,48,17,0.9309236947791165,0.3177880184331797,0.9811320754716981,0.7272727272727273,210.0,1.0,True,completed,
+5,NeuralNetwork,ROS,8,0.7,63,22,57,17,0.9314285714285713,0.25416666666666665,0.9841269841269841,0.7272727272727273,265.0,1.0,False,completed,
+5,NeuralNetwork,ADASYN,8,0.7,63,22,57,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+5,NeuralNetwork,SMOTE,8,0.7,63,22,57,17,0.9314285714285713,0.2875,0.9841269841269841,0.7727272727272727,265.0,1.0,True,completed,
+5,NeuralNetwork,ROS,8,0.8,72,22,61,17,0.9696586599241467,0.37229437229437223,0.9861111111111112,0.7727272727272727,285.0,1.0,False,completed,
+5,NeuralNetwork,ADASYN,8,0.8,72,22,61,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+5,NeuralNetwork,SMOTE,8,0.8,72,22,61,17,0.9696586599241467,0.3484848484848485,0.9861111111111112,0.7727272727272727,285.0,1.0,True,completed,
+5,NeuralNetwork,ROS,8,0.9,81,22,65,17,0.9370800334168756,0.3484848484848485,0.9753086419753086,0.7727272727272727,315.0,1.0,False,completed,
+5,NeuralNetwork,ADASYN,8,0.9,81,22,65,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+5,NeuralNetwork,SMOTE,8,0.9,81,22,65,17,0.9370800334168756,0.37229437229437223,0.9753086419753086,0.7727272727272727,315.0,1.0,True,completed,
+5,NeuralNetwork,ROS,8,1.0,89,22,67,17,0.9372615937005634,0.40178571428571425,0.9775280898876404,0.8181818181818182,355.0,1.0,False,completed,
+5,NeuralNetwork,ADASYN,8,1.0,89,22,67,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+5,NeuralNetwork,SMOTE,8,1.0,89,22,67,17,0.9319148936170212,0.40178571428571425,0.9775280898876404,0.8181818181818182,355.0,1.0,True,completed,
+5,NeuralNetwork,ROS,9,0.2,18,22,13,17,0.9246376811594204,0.3083333333333333,0.9444444444444444,0.6818181818181818,60.0,1.0,False,completed,
+5,NeuralNetwork,ADASYN,9,0.2,18,22,13,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+5,NeuralNetwork,SMOTE,9,0.2,18,22,13,17,0.9246376811594204,0.3139784946236559,0.9444444444444444,0.6818181818181818,60.0,1.0,True,completed,
+5,NeuralNetwork,ROS,9,0.3,27,22,22,17,0.9282051282051281,0.3473118279569892,0.9629629629629629,0.7272727272727273,100.0,1.0,False,completed,
+5,NeuralNetwork,ADASYN,9,0.3,27,22,22,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+5,NeuralNetwork,SMOTE,9,0.3,27,22,22,17,0.9282051282051281,0.26064516129032256,0.9629629629629629,0.6818181818181818,100.0,1.0,True,completed,
+5,NeuralNetwork,ROS,9,0.4,36,22,31,17,1.0,0.1875,1.0,0.6818181818181818,135.0,1.0,False,completed,
+5,NeuralNetwork,ADASYN,9,0.4,36,22,31,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+5,NeuralNetwork,SMOTE,9,0.4,36,22,31,17,1.0,0.1875,1.0,0.6818181818181818,135.0,1.0,True,completed,
+5,NeuralNetwork,ROS,9,0.5,44,22,41,17,0.9305164319248826,0.26749999999999996,0.9772727272727273,0.7272727272727273,180.0,1.0,False,completed,
+5,NeuralNetwork,ADASYN,9,0.5,44,22,41,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+5,NeuralNetwork,SMOTE,9,0.5,44,22,41,17,0.8609523809523809,0.18064516129032257,0.9545454545454546,0.6363636363636364,180.0,1.0,True,completed,
+5,NeuralNetwork,ROS,9,0.6,53,22,48,17,0.9309236947791165,0.33416666666666667,0.9811320754716981,0.7727272727272727,210.0,1.0,False,completed,
+5,NeuralNetwork,ADASYN,9,0.6,53,22,48,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+5,NeuralNetwork,SMOTE,9,0.6,53,22,48,17,0.9309236947791165,0.33416666666666667,0.9811320754716981,0.7727272727272727,210.0,1.0,True,completed,
+5,NeuralNetwork,ROS,9,0.7,63,22,57,17,0.884638339007271,0.2375,0.9682539682539683,0.7272727272727273,260.0,1.0,False,completed,
+5,NeuralNetwork,ADASYN,9,0.7,63,22,57,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+5,NeuralNetwork,SMOTE,9,0.7,63,22,57,17,0.884638339007271,0.2375,0.9682539682539683,0.7272727272727273,260.0,1.0,True,completed,
+5,NeuralNetwork,ROS,9,0.8,72,22,61,17,0.9368108745383708,0.40178571428571425,0.9722222222222222,0.8181818181818182,270.0,1.0,False,completed,
+5,NeuralNetwork,ADASYN,9,0.8,72,22,61,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+5,NeuralNetwork,SMOTE,9,0.8,72,22,61,17,0.9368108745383708,0.40178571428571425,0.9722222222222222,0.8181818181818182,270.0,1.0,True,completed,
+5,NeuralNetwork,ROS,9,0.9,81,22,65,17,0.9370800334168756,0.33416666666666667,0.9753086419753086,0.7727272727272727,315.0,1.0,False,completed,
+5,NeuralNetwork,ADASYN,9,0.9,81,22,65,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+5,NeuralNetwork,SMOTE,9,0.9,81,22,65,17,0.9317333333333334,0.40178571428571425,0.9753086419753086,0.8181818181818182,315.0,1.0,True,completed,
+5,NeuralNetwork,ROS,9,1.0,89,22,67,17,0.9180451127819549,0.3151515151515151,0.9662921348314607,0.7727272727272727,355.0,1.0,False,completed,
+5,NeuralNetwork,ADASYN,9,1.0,89,22,67,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+5,NeuralNetwork,SMOTE,9,1.0,89,22,67,17,0.909047619047619,0.3484848484848485,0.9662921348314607,0.7727272727272727,355.0,1.0,True,completed,
+5,NeuralNetwork,ROS,10,0.2,18,22,13,17,0.9238095238095237,0.18181818181818182,0.9444444444444444,0.6818181818181818,55.0,1.0,False,completed,
+5,NeuralNetwork,ADASYN,10,0.2,18,22,13,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+5,NeuralNetwork,SMOTE,10,0.2,18,22,13,17,0.9238095238095237,0.18181818181818182,0.9444444444444444,0.6818181818181818,55.0,1.0,True,completed,
+5,NeuralNetwork,ROS,10,0.3,27,22,24,17,1.0,0.18181818181818182,1.0,0.6818181818181818,105.0,1.0,False,completed,
+5,NeuralNetwork,ADASYN,10,0.3,27,22,24,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+5,NeuralNetwork,SMOTE,10,0.3,27,22,24,17,1.0,0.18181818181818182,1.0,0.6818181818181818,105.0,1.0,True,completed,
+5,NeuralNetwork,ROS,10,0.4,36,22,33,17,1.0,0.26749999999999996,1.0,0.7272727272727273,145.0,1.0,False,completed,
+5,NeuralNetwork,ADASYN,10,0.4,36,22,33,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+5,NeuralNetwork,SMOTE,10,0.4,36,22,33,17,1.0,0.26749999999999996,1.0,0.7272727272727273,145.0,1.0,True,completed,
+5,NeuralNetwork,ROS,10,0.5,44,22,41,17,1.0,0.26181818181818184,1.0,0.7272727272727273,185.0,1.0,False,completed,
+5,NeuralNetwork,ADASYN,10,0.5,44,22,41,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+5,NeuralNetwork,SMOTE,10,0.5,44,22,41,17,1.0,0.26181818181818184,1.0,0.7272727272727273,185.0,1.0,True,completed,
+5,NeuralNetwork,ROS,10,0.6,53,22,48,17,0.899883855981417,0.35416666666666663,0.9622641509433962,0.7727272727272727,210.0,1.0,False,completed,
+5,NeuralNetwork,ADASYN,10,0.6,53,22,48,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+5,NeuralNetwork,SMOTE,10,0.6,53,22,48,17,0.9309236947791165,0.3484848484848485,0.9811320754716981,0.7727272727272727,210.0,1.0,True,completed,
+5,NeuralNetwork,ROS,10,0.7,62,22,56,17,0.9313531353135314,0.35416666666666663,0.9838709677419355,0.7727272727272727,255.0,1.0,False,completed,
+5,NeuralNetwork,ADASYN,10,0.7,62,22,56,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+5,NeuralNetwork,SMOTE,10,0.7,62,22,56,17,0.9313531353135314,0.25416666666666665,0.9838709677419355,0.7272727272727273,255.0,1.0,True,completed,
+5,NeuralNetwork,ROS,10,0.8,71,22,61,17,0.9696894409937888,0.18181818181818182,0.9859154929577465,0.6818181818181818,290.0,1.0,False,completed,
+5,NeuralNetwork,ADASYN,10,0.8,71,22,61,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+5,NeuralNetwork,SMOTE,10,0.8,71,22,61,17,0.9696894409937888,0.2375,0.9859154929577465,0.7272727272727273,290.0,1.0,True,completed,
+5,NeuralNetwork,ROS,10,0.9,81,22,65,17,0.9370800334168756,0.2961038961038961,0.9753086419753086,0.7727272727272727,315.0,1.0,False,completed,
+5,NeuralNetwork,ADASYN,10,0.9,81,22,65,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+5,NeuralNetwork,SMOTE,10,0.9,81,22,65,17,0.9370800334168756,0.2961038961038961,0.9753086419753086,0.7727272727272727,315.0,1.0,True,completed,
+5,NeuralNetwork,ROS,10,1.0,89,22,67,17,0.9372615937005634,0.40178571428571425,0.9775280898876404,0.8181818181818182,355.0,1.0,False,completed,
+5,NeuralNetwork,ADASYN,10,1.0,89,22,67,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+5,NeuralNetwork,SMOTE,10,1.0,89,22,67,17,0.9372615937005634,0.4208333333333333,0.9775280898876404,0.8181818181818182,355.0,1.0,True,completed,
+6,NeuralNetwork,ROS,1,0.2,18,21,14,17,0.8888888888888888,0.14444444444444446,0.9444444444444444,0.6190476190476191,66.0,1.0,False,completed,
+6,NeuralNetwork,ADASYN,1,0.2,18,21,14,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+6,NeuralNetwork,SMOTE,1,0.2,18,21,14,17,0.8888888888888888,0.14942528735632185,0.9444444444444444,0.6190476190476191,66.0,1.0,True,completed,
+6,NeuralNetwork,ROS,1,0.3,27,21,23,17,0.9333333333333332,0.16810344827586207,0.9629629629629629,0.5714285714285714,102.0,1.0,False,completed,
+6,NeuralNetwork,ADASYN,1,0.3,27,21,23,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+6,NeuralNetwork,SMOTE,1,0.3,27,21,23,17,0.9206349206349208,0.1264367816091954,0.9629629629629629,0.5238095238095238,102.0,1.0,True,completed,
+6,NeuralNetwork,ROS,1,0.4,36,21,32,17,0.9523809523809524,0.3076923076923077,0.9722222222222222,0.6190476190476191,144.0,1.0,False,completed,
+6,NeuralNetwork,ADASYN,1,0.4,36,21,32,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+6,NeuralNetwork,SMOTE,1,0.4,36,21,32,17,0.9481481481481482,0.3076923076923077,0.9722222222222222,0.6190476190476191,144.0,1.0,True,completed,
+6,NeuralNetwork,ROS,1,0.5,45,21,41,17,0.9481481481481482,0.21666666666666667,0.9777777777777777,0.6190476190476191,198.0,1.0,False,completed,
+6,NeuralNetwork,ADASYN,1,0.5,45,21,41,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+6,NeuralNetwork,SMOTE,1,0.5,45,21,41,17,0.9481481481481482,0.13333333333333333,0.9777777777777777,0.5714285714285714,198.0,1.0,True,completed,
+6,NeuralNetwork,ROS,1,0.6,54,21,50,17,0.9633699633699634,0.13333333333333333,0.9814814814814815,0.5714285714285714,234.0,1.0,False,completed,
+6,NeuralNetwork,ADASYN,1,0.6,54,21,50,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+6,NeuralNetwork,SMOTE,1,0.6,54,21,50,17,0.9555555555555556,0.13095238095238096,0.9814814814814815,0.5238095238095238,234.0,1.0,True,completed,
+6,NeuralNetwork,ROS,1,0.7,64,21,57,17,0.9633699633699634,0.1264367816091954,0.984375,0.5238095238095238,294.0,1.0,False,completed,
+6,NeuralNetwork,ADASYN,1,0.7,64,21,57,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+6,NeuralNetwork,SMOTE,1,0.7,64,21,57,17,0.9555555555555556,0.1264367816091954,0.984375,0.5238095238095238,294.0,1.0,True,completed,
+6,NeuralNetwork,ROS,1,0.8,72,21,61,17,0.9674185463659147,0.1712820512820513,0.9861111111111112,0.5238095238095238,324.0,1.0,False,completed,
+6,NeuralNetwork,ADASYN,1,0.8,72,21,61,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+6,NeuralNetwork,SMOTE,1,0.8,72,21,61,17,0.9674185463659147,0.15064102564102563,0.9861111111111112,0.47619047619047616,324.0,1.0,True,completed,
+6,NeuralNetwork,ROS,1,0.9,82,21,65,17,0.9776021080368906,0.12222222222222222,0.9878048780487805,0.5238095238095238,360.0,1.0,False,completed,
+6,NeuralNetwork,ADASYN,1,0.9,82,21,65,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+6,NeuralNetwork,SMOTE,1,0.9,82,21,65,17,0.9776021080368906,0.12222222222222222,0.9878048780487805,0.5238095238095238,360.0,1.0,True,completed,
+6,NeuralNetwork,ROS,1,1.0,90,21,67,17,0.9430342068023227,0.13333333333333333,0.9777777777777777,0.5714285714285714,408.0,1.0,False,completed,
+6,NeuralNetwork,ADASYN,1,1.0,90,21,67,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+6,NeuralNetwork,SMOTE,1,1.0,90,21,67,17,0.9776021080368906,0.13095238095238096,0.9888888888888889,0.5238095238095238,408.0,1.0,True,completed,
+6,NeuralNetwork,ROS,2,0.2,18,21,14,17,0.9111111111111111,0.12903225806451613,0.9444444444444444,0.5714285714285714,60.0,1.0,False,completed,
+6,NeuralNetwork,ADASYN,2,0.2,18,21,14,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+6,NeuralNetwork,SMOTE,2,0.2,18,21,14,17,0.9111111111111111,0.25555555555555554,0.9444444444444444,0.6666666666666666,60.0,1.0,True,completed,
+6,NeuralNetwork,ROS,2,0.3,27,21,23,17,0.942857142857143,0.2231182795698925,0.9629629629629629,0.6666666666666666,102.0,1.0,False,completed,
+6,NeuralNetwork,ADASYN,2,0.3,27,21,23,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+6,NeuralNetwork,SMOTE,2,0.3,27,21,23,17,0.942857142857143,0.1910919540229885,0.9629629629629629,0.6666666666666666,102.0,1.0,True,completed,
+6,NeuralNetwork,ROS,2,0.4,36,21,32,17,0.961038961038961,0.21153846153846154,0.9722222222222222,0.5714285714285714,132.0,1.0,False,completed,
+6,NeuralNetwork,ADASYN,2,0.4,36,21,32,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+6,NeuralNetwork,SMOTE,2,0.4,36,21,32,17,0.961038961038961,0.21153846153846154,0.9722222222222222,0.5714285714285714,132.0,1.0,True,completed,
+6,NeuralNetwork,ROS,2,0.5,45,21,41,17,0.8848861283643893,0.1909722222222222,0.9555555555555556,0.6666666666666666,210.0,1.0,False,completed,
+6,NeuralNetwork,ADASYN,2,0.5,45,21,41,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+6,NeuralNetwork,SMOTE,2,0.5,45,21,41,17,0.9206349206349208,0.18740399385560677,0.9777777777777777,0.6666666666666666,210.0,1.0,True,completed,
+6,NeuralNetwork,ROS,2,0.6,54,21,50,17,0.9576719576719577,0.13978494623655915,0.9814814814814815,0.6190476190476191,252.0,1.0,False,completed,
+6,NeuralNetwork,ADASYN,2,0.6,54,21,50,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+6,NeuralNetwork,SMOTE,2,0.6,54,21,50,17,0.9515151515151515,0.13333333333333333,0.9814814814814815,0.5714285714285714,252.0,1.0,True,completed,
+6,NeuralNetwork,ROS,2,0.7,64,21,57,17,0.9650793650793651,0.24691358024691357,0.984375,0.5714285714285714,288.0,1.0,False,completed,
+6,NeuralNetwork,ADASYN,2,0.7,64,21,57,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+6,NeuralNetwork,SMOTE,2,0.7,64,21,57,17,0.9568627450980393,0.23931623931623933,0.984375,0.5238095238095238,288.0,1.0,True,completed,
+6,NeuralNetwork,ROS,2,0.8,72,21,61,17,0.9674185463659147,0.1264367816091954,0.9861111111111112,0.5238095238095238,324.0,1.0,False,completed,
+6,NeuralNetwork,ADASYN,2,0.8,72,21,61,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+6,NeuralNetwork,SMOTE,2,0.8,72,21,61,17,0.9674185463659147,0.1264367816091954,0.9861111111111112,0.5238095238095238,324.0,1.0,True,completed,
+6,NeuralNetwork,ROS,2,0.9,82,21,65,17,0.9776021080368906,0.3020833333333333,0.9878048780487805,0.6666666666666666,360.0,1.0,False,completed,
+6,NeuralNetwork,ADASYN,2,0.9,82,21,65,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+6,NeuralNetwork,SMOTE,2,0.9,82,21,65,17,0.9776021080368906,0.20679012345679013,0.9878048780487805,0.5238095238095238,360.0,1.0,True,completed,
+6,NeuralNetwork,ROS,2,1.0,90,21,67,17,0.9402469135802468,0.11538461538461538,0.9777777777777777,0.42857142857142855,408.0,1.0,False,completed,
+6,NeuralNetwork,ADASYN,2,1.0,90,21,67,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+6,NeuralNetwork,SMOTE,2,1.0,90,21,67,17,0.9776021080368906,0.12345679012345678,0.9888888888888889,0.47619047619047616,408.0,1.0,True,completed,
+6,NeuralNetwork,ROS,3,0.2,18,21,14,17,0.8888888888888888,0.14285714285714285,0.9444444444444444,0.5714285714285714,66.0,1.0,False,completed,
+6,NeuralNetwork,ADASYN,3,0.2,18,21,14,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+6,NeuralNetwork,SMOTE,3,0.2,18,21,14,17,0.8888888888888888,0.12820512820512822,0.9444444444444444,0.47619047619047616,66.0,1.0,True,completed,
+6,NeuralNetwork,ROS,3,0.3,27,21,23,17,0.9481481481481482,0.343045843045843,0.9629629629629629,0.7142857142857143,96.0,1.0,False,completed,
+6,NeuralNetwork,ADASYN,3,0.3,27,21,23,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+6,NeuralNetwork,SMOTE,3,0.3,27,21,23,17,0.9292929292929294,0.2938034188034188,0.9629629629629629,0.6190476190476191,96.0,1.0,True,completed,
+6,NeuralNetwork,ROS,3,0.4,36,21,32,17,0.9515151515151515,0.09722222222222222,0.9722222222222222,0.3333333333333333,138.0,1.0,False,completed,
+6,NeuralNetwork,ADASYN,3,0.4,36,21,32,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+6,NeuralNetwork,SMOTE,3,0.4,36,21,32,17,0.9515151515151515,0.1111111111111111,0.9722222222222222,0.38095238095238093,138.0,1.0,True,completed,
+6,NeuralNetwork,ROS,3,0.5,45,21,41,17,0.9122507122507121,0.12903225806451613,0.9555555555555556,0.5714285714285714,198.0,1.0,False,completed,
+6,NeuralNetwork,ADASYN,3,0.5,45,21,41,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+6,NeuralNetwork,SMOTE,3,0.5,45,21,41,17,0.9481481481481482,0.1149425287356322,0.9777777777777777,0.47619047619047616,198.0,1.0,True,completed,
+6,NeuralNetwork,ROS,3,0.6,54,21,50,17,0.9633699633699634,0.12,0.9814814814814815,0.42857142857142855,234.0,1.0,False,completed,
+6,NeuralNetwork,ADASYN,3,0.6,54,21,50,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+6,NeuralNetwork,SMOTE,3,0.6,54,21,50,17,0.9633699633699634,0.13580246913580246,0.9814814814814815,0.5238095238095238,234.0,1.0,True,completed,
+6,NeuralNetwork,ROS,3,0.7,64,21,57,17,0.9674185463659147,0.13978494623655915,0.984375,0.6190476190476191,276.0,1.0,False,completed,
+6,NeuralNetwork,ADASYN,3,0.7,64,21,57,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+6,NeuralNetwork,SMOTE,3,0.7,64,21,57,17,0.9587301587301588,0.1264367816091954,0.984375,0.5238095238095238,276.0,1.0,True,completed,
+6,NeuralNetwork,ROS,3,0.8,72,21,61,17,0.9339926430682023,0.12903225806451613,0.9722222222222222,0.5714285714285714,312.0,1.0,False,completed,
+6,NeuralNetwork,ADASYN,3,0.8,72,21,61,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+6,NeuralNetwork,SMOTE,3,0.8,72,21,61,17,0.9689440993788819,0.12222222222222222,0.9861111111111112,0.5238095238095238,312.0,1.0,True,completed,
+6,NeuralNetwork,ROS,3,0.9,82,21,65,17,0.9776021080368906,0.13580246913580246,0.9878048780487805,0.5238095238095238,360.0,1.0,False,completed,
+6,NeuralNetwork,ADASYN,3,0.9,82,21,65,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+6,NeuralNetwork,SMOTE,3,0.9,82,21,65,17,0.9776021080368906,0.13333333333333333,0.9878048780487805,0.5714285714285714,360.0,1.0,True,completed,
+6,NeuralNetwork,ROS,3,1.0,90,21,67,17,0.9430342068023227,0.125,0.9777777777777777,0.5714285714285714,408.0,1.0,False,completed,
+6,NeuralNetwork,ADASYN,3,1.0,90,21,67,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+6,NeuralNetwork,SMOTE,3,1.0,90,21,67,17,0.9402469135802468,0.1264367816091954,0.9777777777777777,0.5238095238095238,408.0,1.0,True,completed,
+6,NeuralNetwork,ROS,4,0.2,18,21,14,17,0.9206349206349208,0.2260536398467433,0.9444444444444444,0.5238095238095238,48.0,1.0,False,completed,
+6,NeuralNetwork,ADASYN,4,0.2,18,21,14,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+6,NeuralNetwork,SMOTE,4,0.2,18,21,14,17,0.9206349206349208,0.2098765432098765,0.9444444444444444,0.42857142857142855,48.0,1.0,True,completed,
+6,NeuralNetwork,ROS,4,0.3,27,21,23,17,0.911111111111111,0.125,0.9629629629629629,0.5714285714285714,114.0,1.0,False,completed,
+6,NeuralNetwork,ADASYN,4,0.3,27,21,23,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+6,NeuralNetwork,SMOTE,4,0.3,27,21,23,17,0.9111111111111111,0.125,0.9629629629629629,0.5714285714285714,114.0,1.0,True,completed,
+6,NeuralNetwork,ROS,4,0.4,36,21,32,17,0.9515151515151515,0.13333333333333333,0.9722222222222222,0.5714285714285714,138.0,1.0,False,completed,
+6,NeuralNetwork,ADASYN,4,0.4,36,21,32,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+6,NeuralNetwork,SMOTE,4,0.4,36,21,32,17,0.9515151515151515,0.12345679012345678,0.9722222222222222,0.47619047619047616,138.0,1.0,True,completed,
+6,NeuralNetwork,ROS,4,0.5,45,21,41,17,0.9515151515151515,0.4761904761904761,0.9777777777777777,0.7142857142857143,192.0,1.0,False,completed,
+6,NeuralNetwork,ADASYN,4,0.5,45,21,41,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+6,NeuralNetwork,SMOTE,4,0.5,45,21,41,17,0.9515151515151515,0.22126436781609193,0.9777777777777777,0.6190476190476191,192.0,1.0,True,completed,
+6,NeuralNetwork,ROS,4,0.6,54,21,50,17,0.9633699633699634,0.1264367816091954,0.9814814814814815,0.5238095238095238,234.0,1.0,False,completed,
+6,NeuralNetwork,ADASYN,4,0.6,54,21,50,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+6,NeuralNetwork,SMOTE,4,0.6,54,21,50,17,0.9555555555555556,0.11904761904761905,0.9814814814814815,0.47619047619047616,234.0,1.0,True,completed,
+6,NeuralNetwork,ROS,4,0.7,64,21,57,17,0.9674185463659147,0.1149425287356322,0.984375,0.47619047619047616,276.0,1.0,False,completed,
+6,NeuralNetwork,ADASYN,4,0.7,64,21,57,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+6,NeuralNetwork,SMOTE,4,0.7,64,21,57,17,0.9587301587301588,0.12903225806451613,0.984375,0.5714285714285714,276.0,1.0,True,completed,
+6,NeuralNetwork,ROS,4,0.8,72,21,61,17,0.9339926430682023,0.13444444444444445,0.9722222222222222,0.42857142857142855,312.0,1.0,False,completed,
+6,NeuralNetwork,ADASYN,4,0.8,72,21,61,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+6,NeuralNetwork,SMOTE,4,0.8,72,21,61,17,0.9689440993788819,0.12987012987012989,0.9861111111111112,0.38095238095238093,312.0,1.0,True,completed,
+6,NeuralNetwork,ROS,4,0.9,82,21,65,17,0.9776021080368906,0.11904761904761905,0.9878048780487805,0.47619047619047616,360.0,1.0,False,completed,
+6,NeuralNetwork,ADASYN,4,0.9,82,21,65,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+6,NeuralNetwork,SMOTE,4,0.9,82,21,65,17,0.9776021080368906,0.23015873015873015,0.9878048780487805,0.5238095238095238,360.0,1.0,True,completed,
+6,NeuralNetwork,ROS,4,1.0,90,21,67,17,0.9430342068023227,0.11904761904761905,0.9777777777777777,0.47619047619047616,408.0,1.0,False,completed,
+6,NeuralNetwork,ADASYN,4,1.0,90,21,67,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+6,NeuralNetwork,SMOTE,4,1.0,90,21,67,17,0.9402469135802468,0.11904761904761905,0.9777777777777777,0.47619047619047616,408.0,1.0,True,completed,
+6,NeuralNetwork,ROS,5,0.2,18,21,14,17,0.8888888888888888,0.12345679012345678,0.9444444444444444,0.47619047619047616,66.0,1.0,False,completed,
+6,NeuralNetwork,ADASYN,5,0.2,18,21,14,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+6,NeuralNetwork,SMOTE,5,0.2,18,21,14,17,0.8888888888888888,0.18571428571428572,0.9444444444444444,0.5714285714285714,66.0,1.0,True,completed,
+6,NeuralNetwork,ROS,5,0.3,27,21,23,17,0.911111111111111,0.1264367816091954,0.9629629629629629,0.5238095238095238,108.0,1.0,False,completed,
+6,NeuralNetwork,ADASYN,5,0.3,27,21,23,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+6,NeuralNetwork,SMOTE,5,0.3,27,21,23,17,0.9111111111111111,0.2037037037037037,0.9629629629629629,0.6190476190476191,108.0,1.0,True,completed,
+6,NeuralNetwork,ROS,5,0.4,36,21,32,17,0.9523809523809524,0.2261904761904762,0.9722222222222222,0.6666666666666666,150.0,1.0,False,completed,
+6,NeuralNetwork,ADASYN,5,0.4,36,21,32,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+6,NeuralNetwork,SMOTE,5,0.4,36,21,32,17,0.9481481481481482,0.2261904761904762,0.9722222222222222,0.6666666666666666,150.0,1.0,True,completed,
+6,NeuralNetwork,ROS,5,0.5,45,21,41,17,0.9481481481481482,0.23666666666666666,0.9777777777777777,0.5238095238095238,198.0,1.0,False,completed,
+6,NeuralNetwork,ADASYN,5,0.5,45,21,41,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+6,NeuralNetwork,SMOTE,5,0.5,45,21,41,17,0.9481481481481482,0.23666666666666666,0.9777777777777777,0.5238095238095238,198.0,1.0,True,completed,
+6,NeuralNetwork,ROS,5,0.6,54,21,50,17,0.9633699633699634,0.1264367816091954,0.9814814814814815,0.5238095238095238,234.0,1.0,False,completed,
+6,NeuralNetwork,ADASYN,5,0.6,54,21,50,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+6,NeuralNetwork,SMOTE,5,0.6,54,21,50,17,0.9555555555555556,0.13095238095238096,0.9814814814814815,0.5238095238095238,234.0,1.0,True,completed,
+6,NeuralNetwork,ROS,5,0.7,64,21,57,17,0.9674185463659147,0.1264367816091954,0.984375,0.5238095238095238,276.0,1.0,False,completed,
+6,NeuralNetwork,ADASYN,5,0.7,64,21,57,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+6,NeuralNetwork,SMOTE,5,0.7,64,21,57,17,0.9674185463659147,0.1264367816091954,0.984375,0.5238095238095238,276.0,1.0,True,completed,
+6,NeuralNetwork,ROS,5,0.8,72,21,61,17,0.9689440993788819,0.1264367816091954,0.9861111111111112,0.5238095238095238,312.0,1.0,False,completed,
+6,NeuralNetwork,ADASYN,5,0.8,72,21,61,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+6,NeuralNetwork,SMOTE,5,0.8,72,21,61,17,0.96,0.12345679012345678,0.9861111111111112,0.47619047619047616,312.0,1.0,True,completed,
+6,NeuralNetwork,ROS,5,0.9,82,21,65,17,0.9776021080368906,0.13095238095238096,0.9878048780487805,0.5238095238095238,360.0,1.0,False,completed,
+6,NeuralNetwork,ADASYN,5,0.9,82,21,65,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+6,NeuralNetwork,SMOTE,5,0.9,82,21,65,17,0.9776021080368906,0.13095238095238096,0.9878048780487805,0.5238095238095238,360.0,1.0,True,completed,
+6,NeuralNetwork,ROS,5,1.0,90,21,67,17,0.9748148148148147,0.13095238095238096,0.9888888888888889,0.5238095238095238,408.0,1.0,False,completed,
+6,NeuralNetwork,ADASYN,5,1.0,90,21,67,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+6,NeuralNetwork,SMOTE,5,1.0,90,21,67,17,0.9776021080368906,0.13095238095238096,0.9888888888888889,0.5238095238095238,408.0,1.0,True,completed,
+6,NeuralNetwork,ROS,6,0.2,18,21,14,17,0.8888888888888888,0.13541666666666666,0.9444444444444444,0.6190476190476191,66.0,1.0,False,completed,
+6,NeuralNetwork,ADASYN,6,0.2,18,21,14,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+6,NeuralNetwork,SMOTE,6,0.2,18,21,14,17,0.8888888888888888,0.26587301587301587,0.9444444444444444,0.6666666666666666,66.0,1.0,True,completed,
+6,NeuralNetwork,ROS,6,0.3,27,21,23,17,0.8888888888888888,0.13541666666666666,0.9629629629629629,0.6190476190476191,120.0,1.0,False,completed,
+6,NeuralNetwork,ADASYN,6,0.3,27,21,23,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+6,NeuralNetwork,SMOTE,6,0.3,27,21,23,17,0.8888888888888888,0.13541666666666666,0.9629629629629629,0.6190476190476191,120.0,1.0,True,completed,
+6,NeuralNetwork,ROS,6,0.4,36,21,32,17,0.9576719576719577,0.20498084291187738,0.9722222222222222,0.6666666666666666,138.0,1.0,False,completed,
+6,NeuralNetwork,ADASYN,6,0.4,36,21,32,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+6,NeuralNetwork,SMOTE,6,0.4,36,21,32,17,0.9576719576719577,0.1984126984126984,0.9722222222222222,0.6190476190476191,138.0,1.0,True,completed,
+6,NeuralNetwork,ROS,6,0.5,45,21,41,17,0.9070362473347547,0.28858024691358025,0.9555555555555556,0.6190476190476191,204.0,1.0,False,completed,
+6,NeuralNetwork,ADASYN,6,0.5,45,21,41,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+6,NeuralNetwork,SMOTE,6,0.5,45,21,41,17,0.8678828081813156,0.1264367816091954,0.9555555555555556,0.5238095238095238,204.0,1.0,True,completed,
+6,NeuralNetwork,ROS,6,0.6,54,21,50,17,0.9633699633699634,0.18740399385560677,0.9814814814814815,0.6666666666666666,234.0,1.0,False,completed,
+6,NeuralNetwork,ADASYN,6,0.6,54,21,50,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+6,NeuralNetwork,SMOTE,6,0.6,54,21,50,17,0.9555555555555556,0.13333333333333333,0.9814814814814815,0.5714285714285714,234.0,1.0,True,completed,
+6,NeuralNetwork,ROS,6,0.7,64,21,57,17,0.9650793650793651,0.13333333333333333,0.984375,0.5714285714285714,288.0,1.0,False,completed,
+6,NeuralNetwork,ADASYN,6,0.7,64,21,57,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+6,NeuralNetwork,SMOTE,6,0.7,64,21,57,17,0.9568627450980393,0.13333333333333333,0.984375,0.5714285714285714,288.0,1.0,True,completed,
+6,NeuralNetwork,ROS,6,0.8,72,21,61,17,0.9689440993788819,0.10714285714285715,0.9861111111111112,0.42857142857142855,312.0,1.0,False,completed,
+6,NeuralNetwork,ADASYN,6,0.8,72,21,61,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+6,NeuralNetwork,SMOTE,6,0.8,72,21,61,17,0.9689440993788819,0.10714285714285715,0.9861111111111112,0.42857142857142855,312.0,1.0,True,completed,
+6,NeuralNetwork,ROS,6,0.9,82,21,65,17,0.9776021080368906,0.13095238095238096,0.9878048780487805,0.5238095238095238,360.0,1.0,False,completed,
+6,NeuralNetwork,ADASYN,6,0.9,82,21,65,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+6,NeuralNetwork,SMOTE,6,0.9,82,21,65,17,0.9748148148148147,0.12,0.9878048780487805,0.42857142857142855,360.0,1.0,True,completed,
+6,NeuralNetwork,ROS,6,1.0,90,21,67,17,0.9430342068023227,0.1264367816091954,0.9777777777777777,0.5238095238095238,408.0,1.0,False,completed,
+6,NeuralNetwork,ADASYN,6,1.0,90,21,67,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+6,NeuralNetwork,SMOTE,6,1.0,90,21,67,17,0.9776021080368906,0.13095238095238096,0.9888888888888889,0.5238095238095238,408.0,1.0,True,completed,
+6,NeuralNetwork,ROS,7,0.2,18,21,14,17,0.7777777777777777,0.14285714285714285,0.9444444444444444,0.5714285714285714,72.0,1.0,False,completed,
+6,NeuralNetwork,ADASYN,7,0.2,18,21,14,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+6,NeuralNetwork,SMOTE,7,0.2,18,21,14,17,0.7777777777777777,0.14285714285714285,0.9444444444444444,0.5714285714285714,72.0,1.0,True,completed,
+6,NeuralNetwork,ROS,7,0.3,27,21,23,17,0.9111111111111111,0.23754789272030652,0.9629629629629629,0.5714285714285714,108.0,1.0,False,completed,
+6,NeuralNetwork,ADASYN,7,0.3,27,21,23,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+6,NeuralNetwork,SMOTE,7,0.3,27,21,23,17,0.9111111111111111,0.1976190476190476,0.9629629629629629,0.5714285714285714,108.0,1.0,True,completed,
+6,NeuralNetwork,ROS,7,0.4,36,21,32,17,0.9523809523809524,0.18095238095238098,0.9722222222222222,0.6190476190476191,144.0,1.0,False,completed,
+6,NeuralNetwork,ADASYN,7,0.4,36,21,32,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+6,NeuralNetwork,SMOTE,7,0.4,36,21,32,17,0.9481481481481482,0.2191358024691358,0.9722222222222222,0.5714285714285714,144.0,1.0,True,completed,
+6,NeuralNetwork,ROS,7,0.5,45,21,41,17,0.9481481481481482,0.13978494623655915,0.9777777777777777,0.6190476190476191,198.0,1.0,False,completed,
+6,NeuralNetwork,ADASYN,7,0.5,45,21,41,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+6,NeuralNetwork,SMOTE,7,0.5,45,21,41,17,0.9481481481481482,0.13978494623655915,0.9777777777777777,0.6190476190476191,198.0,1.0,True,completed,
+6,NeuralNetwork,ROS,7,0.6,54,21,50,17,0.9633699633699634,0.14285714285714285,0.9814814814814815,0.5714285714285714,234.0,1.0,False,completed,
+6,NeuralNetwork,ADASYN,7,0.6,54,21,50,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+6,NeuralNetwork,SMOTE,7,0.6,54,21,50,17,0.9633699633699634,0.14942528735632185,0.9814814814814815,0.6190476190476191,234.0,1.0,True,completed,
+6,NeuralNetwork,ROS,7,0.7,64,21,57,17,0.9299916457811195,0.25396825396825395,0.96875,0.6190476190476191,288.0,1.0,False,completed,
+6,NeuralNetwork,ADASYN,7,0.7,64,21,57,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+6,NeuralNetwork,SMOTE,7,0.7,64,21,57,17,0.9650793650793651,0.24691358024691357,0.984375,0.5714285714285714,288.0,1.0,True,completed,
+6,NeuralNetwork,ROS,7,0.8,72,21,61,17,0.9682539682539683,0.17496807151979565,0.9861111111111112,0.6190476190476191,318.0,1.0,False,completed,
+6,NeuralNetwork,ADASYN,7,0.8,72,21,61,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+6,NeuralNetwork,SMOTE,7,0.8,72,21,61,17,0.9682539682539683,0.16913580246913582,0.9861111111111112,0.5714285714285714,318.0,1.0,True,completed,
+6,NeuralNetwork,ROS,7,0.9,82,21,65,17,0.9748148148148147,0.21428571428571427,0.9878048780487805,0.5714285714285714,360.0,1.0,False,completed,
+6,NeuralNetwork,ADASYN,7,0.9,82,21,65,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+6,NeuralNetwork,SMOTE,7,0.9,82,21,65,17,0.9776021080368906,0.21428571428571427,0.9878048780487805,0.5714285714285714,360.0,1.0,True,completed,
+6,NeuralNetwork,ROS,7,1.0,90,21,67,17,0.9776021080368906,0.24444444444444446,0.9888888888888889,0.6190476190476191,408.0,1.0,False,completed,
+6,NeuralNetwork,ADASYN,7,1.0,90,21,67,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+6,NeuralNetwork,SMOTE,7,1.0,90,21,67,17,0.9748148148148147,0.24206349206349206,0.9888888888888889,0.5714285714285714,408.0,1.0,True,completed,
+6,NeuralNetwork,ROS,8,0.2,18,21,14,17,0.911111111111111,0.18571428571428572,0.9444444444444444,0.5238095238095238,60.0,1.0,False,completed,
+6,NeuralNetwork,ADASYN,8,0.2,18,21,14,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+6,NeuralNetwork,SMOTE,8,0.2,18,21,14,17,0.9111111111111111,0.18095238095238098,0.9444444444444444,0.5238095238095238,60.0,1.0,True,completed,
+6,NeuralNetwork,ROS,8,0.3,27,21,23,17,0.9111111111111111,0.13793103448275862,0.9629629629629629,0.5714285714285714,108.0,1.0,False,completed,
+6,NeuralNetwork,ADASYN,8,0.3,27,21,23,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+6,NeuralNetwork,SMOTE,8,0.3,27,21,23,17,0.9111111111111111,0.12345679012345678,0.9629629629629629,0.47619047619047616,108.0,1.0,True,completed,
+6,NeuralNetwork,ROS,8,0.4,36,21,32,17,0.942857142857143,0.12903225806451613,0.9722222222222222,0.5714285714285714,150.0,1.0,False,completed,
+6,NeuralNetwork,ADASYN,8,0.4,36,21,32,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+6,NeuralNetwork,SMOTE,8,0.4,36,21,32,17,0.925925925925926,0.1264367816091954,0.9722222222222222,0.5238095238095238,150.0,1.0,True,completed,
+6,NeuralNetwork,ROS,8,0.5,45,21,41,17,0.8901050304035377,0.14444444444444446,0.9555555555555556,0.6190476190476191,204.0,1.0,False,completed,
+6,NeuralNetwork,ADASYN,8,0.5,45,21,41,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+6,NeuralNetwork,SMOTE,8,0.5,45,21,41,17,0.871249811548319,0.14444444444444446,0.9555555555555556,0.6190476190476191,204.0,1.0,True,completed,
+6,NeuralNetwork,ROS,8,0.6,54,21,50,17,0.9633699633699634,0.25555555555555554,0.9814814814814815,0.6666666666666666,234.0,1.0,False,completed,
+6,NeuralNetwork,ADASYN,8,0.6,54,21,50,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+6,NeuralNetwork,SMOTE,8,0.6,54,21,50,17,0.9555555555555556,0.24904214559386972,0.9814814814814815,0.6190476190476191,234.0,1.0,True,completed,
+6,NeuralNetwork,ROS,8,0.7,64,21,57,17,0.9663865546218487,0.13333333333333333,0.984375,0.5714285714285714,282.0,1.0,False,completed,
+6,NeuralNetwork,ADASYN,8,0.7,64,21,57,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+6,NeuralNetwork,SMOTE,8,0.7,64,21,57,17,0.9578947368421052,0.11538461538461538,0.984375,0.42857142857142855,282.0,1.0,True,completed,
+6,NeuralNetwork,ROS,8,0.8,72,21,61,17,0.9682539682539683,0.12222222222222222,0.9861111111111112,0.5238095238095238,318.0,1.0,False,completed,
+6,NeuralNetwork,ADASYN,8,0.8,72,21,61,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+6,NeuralNetwork,SMOTE,8,0.8,72,21,61,17,0.9682539682539683,0.12222222222222222,0.9861111111111112,0.5238095238095238,318.0,1.0,True,completed,
+6,NeuralNetwork,ROS,8,0.9,82,21,65,17,0.9776021080368906,0.12222222222222222,0.9878048780487805,0.5238095238095238,360.0,1.0,False,completed,
+6,NeuralNetwork,ADASYN,8,0.9,82,21,65,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+6,NeuralNetwork,SMOTE,8,0.9,82,21,65,17,0.9776021080368906,0.1264367816091954,0.9878048780487805,0.5238095238095238,360.0,1.0,True,completed,
+6,NeuralNetwork,ROS,8,1.0,90,21,67,17,0.9430342068023227,0.13333333333333333,0.9777777777777777,0.5714285714285714,408.0,1.0,False,completed,
+6,NeuralNetwork,ADASYN,8,1.0,90,21,67,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+6,NeuralNetwork,SMOTE,8,1.0,90,21,67,17,0.9180246913580247,0.13095238095238096,0.9777777777777777,0.5238095238095238,408.0,1.0,True,completed,
+6,NeuralNetwork,ROS,9,0.2,18,21,14,17,0.9111111111111111,0.13541666666666666,0.9444444444444444,0.6190476190476191,60.0,1.0,False,completed,
+6,NeuralNetwork,ADASYN,9,0.2,18,21,14,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+6,NeuralNetwork,SMOTE,9,0.2,18,21,14,17,0.9111111111111111,0.13541666666666666,0.9444444444444444,0.6190476190476191,60.0,1.0,True,completed,
+6,NeuralNetwork,ROS,9,0.3,27,21,23,17,0.925925925925926,0.125,0.9629629629629629,0.5714285714285714,96.0,1.0,False,completed,
+6,NeuralNetwork,ADASYN,9,0.3,27,21,23,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+6,NeuralNetwork,SMOTE,9,0.3,27,21,23,17,0.925925925925926,0.125,0.9629629629629629,0.5714285714285714,96.0,1.0,True,completed,
+6,NeuralNetwork,ROS,9,0.4,36,21,32,17,0.942857142857143,0.3135802469135802,0.9722222222222222,0.6190476190476191,150.0,1.0,False,completed,
+6,NeuralNetwork,ADASYN,9,0.4,36,21,32,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+6,NeuralNetwork,SMOTE,9,0.4,36,21,32,17,0.942857142857143,0.18376068376068377,0.9722222222222222,0.5238095238095238,150.0,1.0,True,completed,
+6,NeuralNetwork,ROS,9,0.5,45,21,41,17,0.8901050304035377,0.2261904761904762,0.9555555555555556,0.6190476190476191,204.0,1.0,False,completed,
+6,NeuralNetwork,ADASYN,9,0.5,45,21,41,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+6,NeuralNetwork,SMOTE,9,0.5,45,21,41,17,0.8901050304035377,0.24444444444444446,0.9555555555555556,0.6190476190476191,204.0,1.0,True,completed,
+6,NeuralNetwork,ROS,9,0.6,54,21,50,17,0.9278721278721278,0.11904761904761905,0.9629629629629629,0.47619047619047616,234.0,1.0,False,completed,
+6,NeuralNetwork,ADASYN,9,0.6,54,21,50,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+6,NeuralNetwork,SMOTE,9,0.6,54,21,50,17,0.9555555555555556,0.1111111111111111,0.9814814814814815,0.42857142857142855,234.0,1.0,True,completed,
+6,NeuralNetwork,ROS,9,0.7,64,21,57,17,0.9663865546218487,0.24444444444444446,0.984375,0.6190476190476191,282.0,1.0,False,completed,
+6,NeuralNetwork,ADASYN,9,0.7,64,21,57,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+6,NeuralNetwork,SMOTE,9,0.7,64,21,57,17,0.9578947368421052,0.13541666666666666,0.984375,0.6190476190476191,282.0,1.0,True,completed,
+6,NeuralNetwork,ROS,9,0.8,72,21,61,17,0.9689440993788819,0.16913580246913582,0.9861111111111112,0.5714285714285714,312.0,1.0,False,completed,
+6,NeuralNetwork,ADASYN,9,0.8,72,21,61,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+6,NeuralNetwork,SMOTE,9,0.8,72,21,61,17,0.96,0.12222222222222222,0.9861111111111112,0.5238095238095238,312.0,1.0,True,completed,
+6,NeuralNetwork,ROS,9,0.9,82,21,65,17,0.9428682144794677,0.13793103448275862,0.975609756097561,0.5714285714285714,360.0,1.0,False,completed,
+6,NeuralNetwork,ADASYN,9,0.9,82,21,65,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+6,NeuralNetwork,SMOTE,9,0.9,82,21,65,17,0.9748148148148147,0.33547008547008544,0.9878048780487805,0.6190476190476191,360.0,1.0,True,completed,
+6,NeuralNetwork,ROS,9,1.0,90,21,67,17,0.9776021080368906,0.24444444444444446,0.9888888888888889,0.6190476190476191,408.0,1.0,False,completed,
+6,NeuralNetwork,ADASYN,9,1.0,90,21,67,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+6,NeuralNetwork,SMOTE,9,1.0,90,21,67,17,0.9748148148148147,0.23456790123456792,0.9888888888888889,0.5238095238095238,408.0,1.0,True,completed,
+6,NeuralNetwork,ROS,10,0.2,18,21,14,17,0.7777777777777777,0.19487179487179487,0.9444444444444444,0.5238095238095238,66.0,1.0,False,completed,
+6,NeuralNetwork,ADASYN,10,0.2,18,21,14,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+6,NeuralNetwork,SMOTE,10,0.2,18,21,14,17,0.7777777777777777,0.19487179487179487,0.9444444444444444,0.5238095238095238,66.0,1.0,True,completed,
+6,NeuralNetwork,ROS,10,0.3,27,21,23,17,0.9206349206349208,0.13978494623655915,0.9629629629629629,0.6190476190476191,108.0,1.0,False,completed,
+6,NeuralNetwork,ADASYN,10,0.3,27,21,23,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+6,NeuralNetwork,SMOTE,10,0.3,27,21,23,17,0.9333333333333332,0.14285714285714285,0.9629629629629629,0.5714285714285714,108.0,1.0,True,completed,
+6,NeuralNetwork,ROS,10,0.4,36,21,32,17,0.9576719576719577,0.28978494623655915,0.9722222222222222,0.7142857142857143,138.0,1.0,False,completed,
+6,NeuralNetwork,ADASYN,10,0.4,36,21,32,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+6,NeuralNetwork,SMOTE,10,0.4,36,21,32,17,0.9515151515151515,0.13095238095238096,0.9722222222222222,0.5238095238095238,138.0,1.0,True,completed,
+6,NeuralNetwork,ROS,10,0.5,45,21,41,17,0.9576719576719577,0.18555008210180624,0.9777777777777777,0.6190476190476191,192.0,1.0,False,completed,
+6,NeuralNetwork,ADASYN,10,0.5,45,21,41,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+6,NeuralNetwork,SMOTE,10,0.5,45,21,41,17,0.9515151515151515,0.14102564102564102,0.9777777777777777,0.5238095238095238,192.0,1.0,True,completed,
+6,NeuralNetwork,ROS,10,0.6,54,21,50,17,0.9633699633699634,0.10256410256410257,0.9814814814814815,0.38095238095238093,234.0,1.0,False,completed,
+6,NeuralNetwork,ADASYN,10,0.6,54,21,50,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+6,NeuralNetwork,SMOTE,10,0.6,54,21,50,17,0.9633699633699634,0.09333333333333334,0.9814814814814815,0.3333333333333333,234.0,1.0,True,completed,
+6,NeuralNetwork,ROS,10,0.7,64,21,57,17,0.9663865546218487,0.1149425287356322,0.984375,0.47619047619047616,282.0,1.0,False,completed,
+6,NeuralNetwork,ADASYN,10,0.7,64,21,57,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+6,NeuralNetwork,SMOTE,10,0.7,64,21,57,17,0.9663865546218487,0.1149425287356322,0.984375,0.47619047619047616,282.0,1.0,True,completed,
+6,NeuralNetwork,ROS,10,0.8,72,21,61,17,0.9689440993788819,0.13793103448275862,0.9861111111111112,0.5714285714285714,312.0,1.0,False,completed,
+6,NeuralNetwork,ADASYN,10,0.8,72,21,61,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+6,NeuralNetwork,SMOTE,10,0.8,72,21,61,17,0.9689440993788819,0.1264367816091954,0.9861111111111112,0.5238095238095238,312.0,1.0,True,completed,
+6,NeuralNetwork,ROS,10,0.9,82,21,65,17,0.9776021080368906,0.13095238095238096,0.9878048780487805,0.5238095238095238,360.0,1.0,False,completed,
+6,NeuralNetwork,ADASYN,10,0.9,82,21,65,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+6,NeuralNetwork,SMOTE,10,0.9,82,21,65,17,0.9776021080368906,0.14102564102564102,0.9878048780487805,0.5238095238095238,360.0,1.0,True,completed,
+6,NeuralNetwork,ROS,10,1.0,90,21,67,17,0.9776021080368906,0.125,0.9888888888888889,0.5714285714285714,408.0,1.0,False,completed,
+6,NeuralNetwork,ADASYN,10,1.0,90,21,67,17,,,,,,,,infeasible,ADASYN could not be fitted: Not any neigbours belong to the majority class. This case will induce a NaN case with a division by zero. ADASYN is not suited for this specific dataset. Use SMOTE instead.
+6,NeuralNetwork,SMOTE,10,1.0,90,21,67,17,0.9748148148148147,0.11904761904761905,0.9888888888888889,0.47619047619047616,408.0,1.0,True,completed,
